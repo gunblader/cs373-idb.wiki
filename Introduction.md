@@ -12,9 +12,9 @@ Cats Galore is the purrrrrfect solution for anyone looking to adopt a cat, it gi
 
 
 ##Use Cases
-Cats Galore is the ultimate assistant in adopting a cat. It contains information on cat breeds, cats available for adoption and organizations where cats can be adopted. The website is backed by a RESTful API which provides information from a database. The website allows for searching by breed, cats available for adoption and adoption organizations.
+Cats Galore is the ultimate assistant in adopting a cat. It contains information on cat breeds, cats available for adoption and organizations where cats can be adopted. The website is backed by a RESTful API which provides information from a database.
 
-Cats Galore was designed with the main use case of being able to effortlessly find a that is available for adoption near 
+Cats Galore was designed with the main use case of being an effortless way of finding cats that are available for adoption near a given location.
 
 
 Fred is looking to buy a cat. Fred doesn't know much about cats he knows he wants a cat like Mittens. Mittens was Fred's childhood pet and they shared many great memories. Fred is sad that he no longer has Mittens so he wants a cat just like Mittens. Well Fred is in luck, Cats Galore makes it easy for Fred to search for cats like Mittens. Fred reminisces on Mittens and compiles a list of what he remembers. Mittens was a grey, playful, intelligent, medium hair length, cat who doesn't shed. After pulling himself together Fred is able to perform a search on Cats Galore and in a matter of seconds he is holding back more tears and coming across countless cute cats. After minutes of searching he has found it, he has found what he was looking for and his name is Crackers.
