@@ -28,6 +28,8 @@ Now, go back to your command line and run your app using ```python3 helloworld.p
 
 If this didn't make too much sense, [here](https://realpython.com/blog/python/flask-by-example-part-1-project-setup/) is a good resource for more information on how to set up Flask.
 
+<strong>Tip:</strong> You can include ```app.debug = True``` in your main function as a really helpful debugger when you run your application on the browser!
+
 ##Embedding Media Services
 
 Many of the cat pictures used on the home page and as a background are taken from a wallpapers [site](https://wall.alphacoders.com/by_sub_category.php?id=134786&name=Cat+Wallpapers) of cute kittens. The pictures used for model pages are from [Petfinder](https://www.petfinder.com). To embed these photos into your html file, you can follow the general template of this html code:<br/> ```<img src="path/to/your/image.jpg" alt="">```. This awesome [Google Maps Generator](http://embedgooglemaps.com/en/) generates a code for you to painlessly copy and paste into your html file to show a map with a thumbnail to a specific address.
