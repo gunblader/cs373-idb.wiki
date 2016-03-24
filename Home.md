@@ -1,4 +1,4 @@
-#Team Catastrophe
+##Team: Catastrophe
 
 ## URL: [catsgalore.me](catsgalore.me)
 
