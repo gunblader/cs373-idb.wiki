@@ -190,3 +190,67 @@ Response when valid returns successfully
 }
 ```
 
+### List All Adoptables By Breed
+
+GET API call to get a list of all Adoptables by Breed with paging. The default page is 0 and page size is 5. There is no default Breed.
+
+`GET http://catsgalore.apiblueprint.org/adoptables/{breed_id}?page=0&page_size=5`
+
+Response when valid returns successfully
+
+`200`
+
+``Response format
+
+`(application/json)`
+
+```javascript
+[
+    {
+        "id": 45678,
+        "org_id": 7890,
+        "name": "marcos",
+        "breed": "siamese",
+        "breed_id" : 1985,
+        "mixed": "No",
+        "age": "Baby",
+        "sex": "Male",
+        "weight": "5 pounds",
+        "images": ["http://images6.fanpop.com/image/photos/33400000/Cute-Cats-cats-33440930-1280-800.jpg"]
+   },
+   ...
+]
+```
+
+### List All Adoptables By Organization
+
+GET API call to get a list of all Adoptables by Organization with paging. The default page is 0 and page size is 5. There is no default organization.
+
+`GET http://catsgalore.apiblueprint.org/adoptables/{breed_id}?page=0&page_size=5`
+
+Response when valid returns successfully
+
+`200`
+
+``Response format
+
+`(application/json)`
+
+```javascript
+[
+    {
+        "id": 45678,
+        "org_id": 7890,
+        "name": "marcos",
+        "breed": "siamese",
+        "breed_id" : 1985,
+        "mixed": "No",
+        "age": "Baby",
+        "sex": "Male",
+        "weight": "5 pounds",
+        "images": ["http://images6.fanpop.com/image/photos/33400000/Cute-Cats-cats-33440930-1280-800.jpg"]
+   },
+   ...
+]
+```
+
