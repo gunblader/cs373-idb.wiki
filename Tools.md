@@ -2,11 +2,15 @@
 
 ##Front-End
 
+To make your application beautiful, you can find many free web templates online on sites such as [Templated](http://templated.co). Cats Galore!'s front-end used the resources given from the downloaded template and added extra tools and features from [Bootstrap](http://getbootstrap.com).
+
+##Back-End
+
 ####Installing and Setting up Flask
 
-Flask is a web framework for Python that makes running web applications simpler. With very little code, you can create a simple Hello World application almost immediately.
+Flask is a web framework for Python that makes running web applications simpler. It is a useful tool to connect your front-end work with the back-end work. With very little code, you can create a simple Hello World application almost immediately.
 
-To get started with Flask on your Mac, you need to first install several things. The first thing you'll need to do is make sure you have pip3 installed. If you do not have it installed, you can open your terminal and use ```sudo apt-get install python3-pip```. Next, you're going to need a virtual environment to run your application on. To get this set up, install virtualenv using ```pip3 install virtualenv``` and then create a virtual environment like this: ```virtualenv .virtualenv```. Now, you can go into your virtual environment by ```cd .virtualenv```. Next, install Flask using ```pip3 install flask```. You should now have everything needed to run a flask application.
+To get started with Flask on your Mac to run your application locally, you need to first install several things. The first thing you'll need to do is make sure you have pip3 installed. If you do not have it installed, you can open your terminal and use ```sudo apt-get install python3-pip```. Next, you're going to need a virtual environment to run your application on. To get this set up, install virtualenv using ```pip3 install virtualenv``` and then create a virtual environment like this: ```virtualenv .virtualenv```. Now, you can go into your virtual environment by ```cd .virtualenv```. Next, install Flask using ```pip3 install flask```. You should now have everything needed to run a flask application.
 
 Now that everything is installed, creating a very simple Hello World application is easy. Start your virtual environment by changing directories into your virtual environment (.virtualenv). When you enter ```source bin/activate```, your virtual environment should start up. Next, make a directory for your project (```mkdir HelloWorld```) and then change directories into it (```cd HelloWorld```). Do ```touch helloworld.py``` to create a python file. In your file, add the following:
 ```
@@ -22,11 +26,7 @@ if __name__ == '__main__':
 ```
 Now, go back to your command line and run your app using ```python3 helloworld.py```. Copy and paste the address given into your web browser. Ta da! There is your simple Hello World application.
 
-If this didn't make too much sense, [here](https://realpython.com/blog/python/flask-by-example-part-1-project-setup/) is where you can go for more information on how to set up Flask.
-
-##Back-End
-
-Hello.
+If this didn't make too much sense, [here](https://realpython.com/blog/python/flask-by-example-part-1-project-setup/) is a good resource for more information on how to set up Flask.
 
 ##Embedding Media Services
 
