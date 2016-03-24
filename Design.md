@@ -18,7 +18,7 @@ Response when valid returns
 
 `(application/json)`
 
-`[
+[
     {
         "id": 2345,
         "breed": "Abyssinian",
@@ -36,7 +36,7 @@ Response when valid returns
         "images": ["http://images6.fanpop.com/image/photos/33400000/Cute-Cats-cats-33440930-1280-800.jpg"]
 
     }
-]`
+]
 
 
 
