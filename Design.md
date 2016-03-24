@@ -306,20 +306,18 @@ Response when valid returns successfully
 `(application/json)`
 
 ```javascript
-[
-    {
-        "id": 45678,
-        "name": "Catastic",
-        "address1": "123 Cat Lane",
-        "address2": "",
-        "city": "Seattle",
-        "state": "Washington",
-        "zip": "98101",
-        "country": "United States",
-        "latitude": 47.6,
-        "longitude": 122.33,
-        "phone": "(281) 330-8004",
-        "fax": "(281) 373-9384",
-        "email": "cutecats@catastic.com"
-    }
-]
+{
+    "id": 45678,
+    "name": "Catastic",
+    "address1": "123 Cat Lane",
+    "address2": "",
+    "city": "Seattle",
+    "state": "Washington",
+    "zip": "98101",
+    "country": "United States",
+    "latitude": 47.6,
+    "longitude": 122.33,
+    "phone": "(281) 330-8004",
+    "fax": "(281) 373-9384",
+    "email": "cutecats@catastic.com"
+}
