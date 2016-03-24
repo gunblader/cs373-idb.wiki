@@ -6,7 +6,8 @@
 
 ### List All Breeds
 
-API call to get a list of all Breeds
+GET API call to get a list of all Breeds with paging. The default page is 0 and page size is 5.
 
+`GET http://catsgalore.apiblueprint.org/breeds?page=0&page_size=5`
 
 ### Breed
