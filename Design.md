@@ -10,7 +10,7 @@ GET API call to get a list of all Breeds with paging. The default page is 0 and 
 
 `GET http://catsgalore.apiblueprint.org/breeds?page=0&page_size=5`
 
-Response when valid returns
+Response when valid returns successfully
 
 `200`
 
@@ -71,7 +71,7 @@ GET API call to get information for a single breed
 
 `GET http://catsgalore.apiblueprint.org/breeds/{breed_id}`
 
-Response when valid returns
+Response when valid returns successfully
 
 `200`
 
@@ -134,7 +134,7 @@ GET API call to get a list of all Adoptables with paging. The default page is 0 
 
 `GET http://catsgalore.apiblueprint.org/adoptables?page=0&page_size=5`
 
-Response when valid returns
+Response when valid returns successfully
 
 `200`
 
