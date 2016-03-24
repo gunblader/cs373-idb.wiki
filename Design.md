@@ -12,10 +12,10 @@ GET API call to get a list of all Breeds with paging. The default page is 0 and 
 
 Response when valid returns
 
- '200'
+`200`
 
 Response format
 
-'(application/json)'
+`(application/json)`
 
 ### Breed
