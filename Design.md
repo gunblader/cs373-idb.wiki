@@ -14,18 +14,18 @@ Response when valid returns
 
 `200`
 
-Response format
+``Response format
 
 `(application/json)`
 
-`[  
-   {  
+`[
+   {
       "id":2345,
       "breed":"Abyssinian",
       "type":"natural",
       "size":"medium",
       "weight":"(7.5 to 16)lb (pounds)",
-      "personality":[  
+      "personality":[
          "active",
          "affectionate",
          "agenda-driven",
@@ -37,18 +37,18 @@ Response format
          "playful",
          "social"
       ],
-      "hair_length":[  
+      "hair_length":[
          "medium",
          "short"
       ],
       "origin":"Egypt",
-      "description":[  
+      "description":[
          "Medium-sized and muscular cat with a ticked coat and the general appearance of a mountain lion",
          "Coat appears iridescent due to its agouti ticking, with bands of color on each hair",
          "Also exists in a Somali variety, which has a  longer coat and furnishings on its ears and tail",
          "Large eyes are surrounded by dark &quot;eyeliner&quot; and then another ring of lighter color"
       ],
-      "temperament":[  
+      "temperament":[
          "active",
          "affectionate",
          "agenda-driven",
@@ -60,22 +60,24 @@ Response format
          "playful",
          "social"
       ],
-      "history":[  
+      "history":[
          "Developed in Egypt in the mid-19th century, despite the reference in the breed&apos;s name to Ethiopia, and ay descend from cats depicted in ancient Egyptian art",
          "Further developed in Great Britain after being brought by soldiers",
          "Known in the United States since first being shown there in 1909, and grew in popularity during the 1930s"
       ],
-      "recognitions":[  
+      "recognitions":[
          "The Cat Fanciers&apos; Association, Inc.  (CFA)",
          "The International Cat Association  (TICA)",
          "The Governing Council of the Cat Fancy  (GCCF)",
          "Fédération Internationale Féline  (FIFe)"
       ],
       "wiki_link":"http://en.wikipedia.org/wiki/Abyssinian_(cat)",
-      "images":[  
+      "images":[
          "http://images6.fanpop.com/image/photos/33400000/Cute-Cats-cats-33440930-1280-800.jpg"
       ]
    }
 ]`
+
+
 
 ### Breed
