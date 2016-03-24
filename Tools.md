@@ -2,17 +2,31 @@
 
 ##Front-End
 
-Trying to adopt a cat can be an overwhelming task. One must consider many things, the most basic being breed, color, age and adoption organization. At face value this doesn't seem like an issue, but when trying to find the purrrrrfect cat it can be.
+####Installing and Setting up Flask
 
-Cats come in all types of breeds, shapes, sizes, colors, and more. Each breed has a unique attitude and way of doing things. Needless to say, no cat is the same. When choosing a cat all these things must be taken into consideration to make sure that the cat is a good fit for you and that you are a good fit for the cat.
+Flask is a web framework for Python that makes running web applications simpler. With very little code, you can create a simple Hello World application almost immediately.
 
-Adoption organizations are also another major factor in the process of adoption. The organization you choose to adopt from plays a huge role in the process of adoption. When only considering one adoption organization the options are severely limited on the cats you have to choose from. There is also the issue of finding organizations that are close to you.
+To get started with Flask on your Mac, you need to first install several things. The first thing you'll need to do is make sure you have pip3 installed. If you do not have it installed, you can open your terminal and use ```sudo apt-get install python3-pip```. Next, you're going to need a virtual environment to run your application on. To get this set up, install virtualenv using ```pip3 install virtualenv``` and then create a virtual environment like this: ```virtualenv .virtualenv```. Now, you can go into your virtual environment by ```cd .virtualenv```. Next, install Flask using ```pip3 install flask```. You should now have everything needed to run a flask application.
+
+Now that everything is installed, creating a very simple Hello World application is easy. Start your virtual environment by changing directories into your virtual environment (.virtualenv). When you enter ```source bin/activate```, your virtual environment should start up. Next, make a directory for your project (```mkdir HelloWorld```) and then change directories into it (```cd HelloWorld```). Do ```touch helloworld.py``` to create a python file. In your file, add the following:
+```
+from flask import Flask
+app = Flask(__name__)
+
+@app.route('/')
+def hello():
+    return "Hello World!"
+
+if __name__ == '__main__':
+    app.run()
+```
+Now, go back to your command line and run your app using ```python3 helloworld.py```. Copy and paste the address given into your web browser. Ta da! There is your simple Hello World application.
+
+If this didn't make too much sense, [here](https://realpython.com/blog/python/flask-by-example-part-1-project-setup/) is where you can go for more information on how to set up Flask.
 
 ##Back-End
 
-Cats Galore is the purrrrrfect solution for anyone looking to adopt a cat. It contains information on cat breeds, cats available for adoption and organizations where cats can be adopted. It allows the user to view all this information in one simple interface, giving them an intuitive and easy way to find the cat of their dreams. The website is backed by a RESTful API which provides information from a database.
-
-Fred is looking to adopt a cat. Fred doesn't know much about cats he knows he wants a cat like Mittens. Mittens was Fred's childhood pet and they shared many great memories. Fred is sad that he no longer has Mittens so he wants a cat just like Mittens. Well Fred is in luck, Cats Galore makes it easy for Fred to search for cats like Mittens. Fred reminisces on Mittens and compiles a list of what he remembers. Mittens was a grey, playful, intelligent, medium hair length, cat who doesn't shed. After pulling himself together Fred is able to perform a search on Cats Galore and in a matter of seconds he is holding back more tears and coming across countless cute cats. After minutes of searching he has found it, he has found what he was looking for and his name is Crackers.
+Hello.
 
 ##Embedding Media Services
 
