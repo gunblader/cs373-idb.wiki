@@ -124,3 +124,37 @@ Response when valid returns
 
     }
 ```
+
+
+## Adoptables
+
+### List All Adoptables
+
+GET API call to get a list of all Adoptables with paging. The default page is 0 and page size is 5.
+
+`GET http://catsgalore.apiblueprint.org/adoptables?page=0&page_size=5`
+
+Response when valid returns
+
+`200`
+
+``Response format
+
+`(application/json)`
+
+```javascript
+        [
+            {
+                "id": 45678,
+                "org_id": 7890,
+                "name": "marcos",
+                "breed": "siamese",
+                "breed_id" : 1985,
+                "mixed": "No",
+                "age": "Baby",
+                "sex": "Male",
+                "weight": "5 pounds",
+                "images": ["http://images6.fanpop.com/image/photos/33400000/Cute-Cats-cats-33440930-1280-800.jpg"]
+            }
+        ]
+```
