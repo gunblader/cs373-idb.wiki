@@ -2,7 +2,7 @@
 
 #RESTful API
 
-The Cats Galore RESTful API offers a handful of calls to get information on Breeds, Adoptables, and Adoption Organizations. Th
+The Cats Galore RESTful API offers a handful of calls to get information on Breeds, Adoptables, and Adoption Organizations. There are three main models which are returned in JSON format. These include Breed, Adoptable, and Organization. Each follows the same format and will include the same attributes, if no information was available then the field will be "" or 0.
 
 ## Apiary
 
@@ -13,6 +13,8 @@ Plenty of information can be found [here](https://apiary.io/how-it-works) and [h
 Here is the [Cats Galore Apiary API](https://app.apiary.io/catsgalore2).
 
 ## Breeds
+
+Following are the API calls that pertain to Breeds
 
 ### List All Breeds
 
@@ -136,8 +138,9 @@ Response when valid returns successfully
     }
 ```
 
-
 ## Adoptables
+
+Following are the API calls that pertain to Adoptables
 
 ### List All Adoptables
 
@@ -264,8 +267,9 @@ Response when valid returns successfully
 ]
 ```
 
-
 ## Organizations
+
+Following are the API calls that pertain to Organizations
 
 ### List All Organizations
 
