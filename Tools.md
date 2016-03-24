@@ -2,7 +2,7 @@
 
 ##Front-End
 
-To make your application beautiful, you can find many free web templates online on sites such as [Templated](http://templated.co). Cats Galore!'s front-end used the resources given from the downloaded template and added extra tools and features from [Bootstrap](http://getbootstrap.com) to customize the web pages to our needs.
+To make your application beautiful, you can find many free web templates online on sites such as [Templated](http://templated.co). Cats Galore!'s front-end used the resources given from the downloaded template and added extra tools and features from [Bootstrap](http://getbootstrap.com) to customize the web pages to our needs. [Font Awesome](https://fortawesome.github.io/Font-Awesome/icons/) offers a variety of vector icons you can use for free!
 
 ##Back-End
 
@@ -30,4 +30,4 @@ If this didn't make too much sense, [here](https://realpython.com/blog/python/fl
 
 ##Embedding Media Services
 
-Many of the cat pictures used on the home page and as a background are taken from a wallpapers [site](https://wall.alphacoders.com/by_sub_category.php?id=134786&name=Cat+Wallpapers) of cute kittens. The pictures used for model pages are from [Petfinder](https://www.petfinder.com). To embed these photos into your html file, you can follow the general template of this html code:<br/> ```<img src="path/to/your/image.jpg" alt="">```.This awesome [Google Maps Generator](http://embedgooglemaps.com/en/) generates a code for you to painlessly copy and paste into your html file to show a map with a thumbnail to a specific address.
+Many of the cat pictures used on the home page and as a background are taken from a wallpapers [site](https://wall.alphacoders.com/by_sub_category.php?id=134786&name=Cat+Wallpapers) of cute kittens. The pictures used for model pages are from [Petfinder](https://www.petfinder.com). To embed these photos into your html file, you can follow the general template of this html code:<br/> ```<img src="path/to/your/image.jpg" alt="">```. This awesome [Google Maps Generator](http://embedgooglemaps.com/en/) generates a code for you to painlessly copy and paste into your html file to show a map with a thumbnail to a specific address.
