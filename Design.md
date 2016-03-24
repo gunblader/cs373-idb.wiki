@@ -2,6 +2,16 @@
 
 #RESTful API
 
+The Cats Galore RESTful API offers a handful of calls to get information on Breeds, Adoptables, and Adoption Organizations. Th
+
+## Apiary
+
+The initial mock-up of the API was performed in Apiary using API Blueprint. This gives a mock way to make calls to the api in order to test out the api without actual implementation.
+
+Plenty of information can be found [here](https://apiary.io/how-it-works) and [here](https://apiblueprint.org/documentation/tutorial.html) on the use of Apiary and API Blueprint.
+
+Here is the [Cats Galore Apiary API](https://app.apiary.io/catsgalore2).
+
 ## Breeds
 
 ### List All Breeds
