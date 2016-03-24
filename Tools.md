@@ -26,9 +26,9 @@ if __name__ == '__main__':
 ```
 Now, go back to your command line and run your app using ```python3 helloworld.py```. Copy and paste the address given into your web browser. Ta da! There is your simple Hello World application.
 
-If this didn't make too much sense, [here](https://realpython.com/blog/python/flask-by-example-part-1-project-setup/) is a good resource for more information on how to set up Flask.
-
 <strong>Tip:</strong> You can include ```app.debug = True``` in your main function as a really helpful debugger when you run your application on the browser!
+
+If this didn't make too much sense, [here](https://realpython.com/blog/python/flask-by-example-part-1-project-setup/) is a good resource for more information on how to set up Flask.
 
 ##Embedding Media Services
 
