@@ -18,6 +18,7 @@ Response when valid returns
 
 `(application/json)`
 
+```JSON
 [
     {
         "id": 2345,
@@ -37,7 +38,7 @@ Response when valid returns
 
     }
 ]
-
+```
 
 
 ### Breed
