@@ -67,7 +67,7 @@ Response when valid returns successfully
 ```
 
 ### Breed
-GET API call to get information for a single breed
+GET API call to get information for a single breed based on ID.
 
 `GET http://catsgalore.apiblueprint.org/breeds/{breed_id}`
 
@@ -158,3 +158,33 @@ Response when valid returns successfully
             }
         ]
 ```
+
+### Adoptable
+
+GET API call to get an adoptables information based on ID.
+
+`GET http://catsgalore.apiblueprint.org/adoptables/{adoprable_id}`
+
+Response when valid returns successfully
+
+`200`
+
+``Response format
+
+`(application/json)`
+
+```javascript
+            {
+                "id": 45678,
+                "org_id": 7890,
+                "name": "marcos",
+                "breed": "siamese",
+                "breed_id" : 1985,
+                "mixed": "No",
+                "age": "Baby",
+                "sex": "Male",
+                "weight": "5 pounds",
+                "images": ["http://images6.fanpop.com/image/photos/33400000/Cute-Cats-cats-33440930-1280-800.jpg"]
+            }
+```
+
