@@ -62,7 +62,8 @@ Response when valid returns successfully
         "wiki_link": "http://en.wikipedia.org/wiki/Abyssinian_(cat)",
         "images": ["http://images6.fanpop.com/image/photos/33400000/Cute-Cats-cats-33440930-1280-800.jpg"]
 
-    }
+    },
+    ...
 ]
 ```
 
@@ -155,7 +156,8 @@ Response when valid returns successfully
                 "sex": "Male",
                 "weight": "5 pounds",
                 "images": ["http://images6.fanpop.com/image/photos/33400000/Cute-Cats-cats-33440930-1280-800.jpg"]
-            }
+            },
+            ...
         ]
 ```
 
