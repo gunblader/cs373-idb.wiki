@@ -1,11 +1,11 @@
-**[Title](https://github.com/rickliao/NobelPrize/wiki/home)**
+**[Title](https://github.com/gunblader/cs373-idb/wiki)**
 
-**[Introduction](https://github.com/rickliao/NobelPrize/wiki/introduction)**
+**[Introduction](https://github.com/gunblader/cs373-idb/wiki/Introduction)**
 
-**[Design](https://github.com/rickliao/NobelPrize/wiki/Graphics-Design)**
+**[Design](https://github.com/gunblader/cs373-idb/wiki/Design)**
 
-**[Tools](https://github.com/rickliao/NobelPrize/wiki/Tools)**
+**[Tools](https://github.com/gunblader/cs373-idb/wiki/Tools)**
 
-**[Hosting](https://github.com/rickliao/NobelPrize/wiki/Hosting)**
+**[Hosting](https://github.com/gunblader/cs373-idb/wiki/Hosting)**
 
-**[Other](https://github.com/rickliao/NobelPrize/wiki/Other-Teams-API)**
+**[Other](https://github.com/gunblader/cs373-idb/wiki/Other)**
