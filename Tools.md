@@ -2,7 +2,7 @@
 
 ##Front-End
 
-To make your application beautiful, you can find many free web templates online on sites such as [Templated](http://templated.co). Cats Galore!'s front-end used the resources given from the downloaded template and added extra tools and features from [Bootstrap](http://getbootstrap.com).
+To make your application beautiful, you can find many free web templates online on sites such as [Templated](http://templated.co). Cats Galore!'s front-end used the resources given from the downloaded template and added extra tools and features from [Bootstrap](http://getbootstrap.com) to customize the pages to our needs.
 
 ##Back-End
 
