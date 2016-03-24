@@ -1,4 +1,4 @@
-**[Title](https://github.com/gunblader/cs373-idb/wiki)**
+**[Cats Galore! Wiki](https://github.com/gunblader/cs373-idb/wiki)**
 
 **[Introduction](https://github.com/gunblader/cs373-idb/wiki/Introduction)**
 
