@@ -254,3 +254,72 @@ Response when valid returns successfully
 ]
 ```
 
+
+## Organizations
+
+### List All Organizations
+
+GET API call to get a list of all Organizations with paging. The default page is 0 and page size is 5.
+
+`GET http://catsgalore.apiblueprint.org/organizations?page=0&page_size=5`
+
+Response when valid returns successfully
+
+`200`
+
+``Response format
+
+`(application/json)`
+
+```javascript
+[
+    {
+        "id": 45678,
+        "name": "Catastic",
+        "address1": "123 Cat Lane",
+        "address2": "",
+        "city": "Seattle",
+        "state": "Washington",
+        "zip": "98101",
+        "country": "United States",
+        "latitude": 47.6,
+        "longitude": 122.33,
+        "phone": "(281) 330-8004",
+        "fax": "(281) 373-9384",
+        "email": "cutecats@catastic.com"
+    }
+]
+```
+
+### Organization
+
+GET API call to get an Organizatioon.
+
+`GET http://catsgalore.apiblueprint.org/organizations/{org_id}`
+
+Response when valid returns successfully
+
+`200`
+
+``Response format
+
+`(application/json)`
+
+```javascript
+[
+    {
+        "id": 45678,
+        "name": "Catastic",
+        "address1": "123 Cat Lane",
+        "address2": "",
+        "city": "Seattle",
+        "state": "Washington",
+        "zip": "98101",
+        "country": "United States",
+        "latitude": 47.6,
+        "longitude": 122.33,
+        "phone": "(281) 330-8004",
+        "fax": "(281) 373-9384",
+        "email": "cutecats@catastic.com"
+    }
+]
