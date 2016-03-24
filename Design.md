@@ -18,7 +18,7 @@ Response when valid returns
 
 `(application/json)`
 
-```JSON
+```javascript
 [
     {
         "id": 2345,
