@@ -9,5 +9,3 @@
 **[Tools](https://github.com/gunblader/cs373-idb/wiki/Tools)**
 
 **[Hosting](https://github.com/gunblader/cs373-idb/wiki/Hosting)**
-
-**[Other](https://github.com/gunblader/cs373-idb/wiki/Other)**
