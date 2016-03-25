@@ -10,6 +10,7 @@ There are 3 main models that back the Cats Galore Database which are Breed, Adop
 
 #Models
 The relationships between the models can be seen below: 
+![](https://github.com/gunblader/cs373-idb/blob/master/python-web-app/models.png)
 
 The models were created in python using the SQLAlchemy extension of Flask. You can find more info on these tools [here](http://www.sqlalchemy.org/).
 Each model is represented by a class that I wrote as its table representation. In each class, I define the __tablename__ to be its name in our backend Database. I also define variables that correspond with the attributes for that model's database counterpart. The __init__ function is a constructor that takes in the attributes as arguments, this is being done implicitly. The __repr__ method is used to show (print) a representation of an instance of a model. Thinking about the models like tables, each attribute (or class variable) is a column in the table and each instance of the class is a row.
