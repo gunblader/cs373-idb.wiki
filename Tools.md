@@ -2,7 +2,7 @@
 
 ##Front-End
 
-To make your application beautiful, you can find many free web templates online on sites such as [Templated](http://templated.co). Cats Galore!'s front-end used the resources given from the downloaded template and added extra tools and features from [Bootstrap](http://getbootstrap.com) to customize the web pages to our needs. [Font Awesome](https://fortawesome.github.io/Font-Awesome/icons/) offers a variety of vector icons you can use for free!
+To make your application beautiful, you can find many free web templates online on sites such as [Templated](http://templated.co). Cats Galore!'s front-end used the resources given from the downloaded template and added extra tools and features from [Bootstrap](http://getbootstrap.com) to customize the web pages to our needs. [Font Awesome](https://fortawesome.github.io/Font-Awesome/icons/) and [Flaticon](http://www.flaticon.com) offers a variety of vector icons you can use for free!
 
 ##Back-End
 
