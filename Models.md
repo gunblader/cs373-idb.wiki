@@ -33,12 +33,17 @@ Each model is represented by a class that I wrote as its table representation. I
 
 **Description** The Description attribute holds a short description for this breed. It is a string and cannot be null.
 
-**Temperament**
-**Shedding**
-**Grooming**
-**History**
-**Recognitions**
-**wikiLink**
+**Temperament** The Temperament attribute holds the temperaments for this breed. It is a string and cannot be null.
+
+**Shedding** Tbe Shedding attribute holds the information on if the breed sheds. It is a string and cannot be null.
+
+**Grooming** The Grooming attribute holds the information on the amount of grooming the breeds needs. It is a string and cannot be null.
+
+**History** The History attribute holds a short history of the breed. It is a string and cannot be null.
+
+**Recognitions** The Recognition attribute hols the information on the recognitions the breed holds. It is a string and cannot be null.
+
+**wikiLink** The wikiLink attribute holds a link to the wikipedia article for the breed. It is a string and cannot be null.
 
 ##Adoptable
 **ID:** The ID is the primary key for each unique Laureate. It is an integer and cannot be null.
@@ -72,9 +77,14 @@ Each model is represented by a class that I wrote as its table representation. I
 
 **Zip** The zip attribute holds the zip code of the Organization location. It is a integer and cannot be null.
 
-**Country**
-**Latitude**
-**Longitude**
-**Phone**
-**Fax**
-**Email**
+**Country** The Country attribute holds the country of the Organization location. It is a string and cannot be null.
+
+**Latitude** The Latitude attribute holds the latitude of the Organization location. It is a double and cannot be null.
+
+**Longitude** The longitude attribute holds the longitude of the Organization location. It is a double and cannot be null.
+
+**Phone** The Phone attribute holds the phone number of the Organization. It is a integer and cannot be null.
+
+**Fax** The Fax attribute holds the fax number of the Organization. It is a integer and cannot be null.
+
+**Email** The email attribute holds the email address of the Organization. It is a string and cannot be null.
