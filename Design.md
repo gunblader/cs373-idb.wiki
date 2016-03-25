@@ -10,7 +10,7 @@ The initial mock-up of the API was performed in Apiary using API Blueprint. This
 
 Plenty of information can be found [here](https://apiary.io/how-it-works) and [here](https://apiblueprint.org/documentation/tutorial.html) on the use of Apiary and API Blueprint.
 
-Here is the [Cats Galore Apiary API](https://app.apiary.io/catsgalore2).
+Here is the [Cats Galore Apiary API](https://app.apiary.io/catsgalore1).
 
 ## Breeds
 
