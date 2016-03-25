@@ -15,16 +15,61 @@ The models were created in python using the SQLAlchemy extension of Flask. You c
 Each model is represented by a class that I wrote as its table representation. In each class, I define the tablename to be its name in our backend Database. I also define variables that correspond with the attributes for that model's database counterpart. The init function is a constructor that takes in the attributes as arguments. The repr function is used to show (print) a representation of an instance of a model. Thinking about the models like tables, each attribute (or class variable) is a column in the table and each instance of the class is a row.
 
 ##Breed
-**ID:** The ID is the primary key for each unique Laureate. It is an integer and cannot be null.
+**ID:** The ID is the primary key for each unique Breed. It is an integer and cannot be null.
 
-**Name:** The name of the laureate is stored in the name attribute. It is a string and cannot be null.
+**Name:** The name of the Breed is stored in the name attribute. It is a string and cannot be null.
+
+**Type** The type attribute tells us if that breed is naturally forming or artificial. Optional.
+
+**Size** The size attribute tells us the size that the breed normally grows to. It is a string and cannot be null.
+
+**Weight** The Weight attribute tells us the weight that the breed normally grows to. It is a string and cannot be null.
+
+**Personality** The personality attribute states the common personality type of this breed. It is a string and cannot be null.
+
+**HairLength** The Hair Length attribute tells us the amount of hair typical for this breed. It is a string and cannot be null.
+
+**Origin** The origin attribute tells us the origin from which this breed came from. It is a string and cannot be null.
+
+**Description** The Description attribute holds a short description for this breed. It is a string and cannot be null.
+
+**Temperament**
+**Shedding**
+**Grooming**
+**History**
+**Recognitions**
+**wikiLink**
 
 ##Adoptable
 **ID:** The ID is the primary key for each unique Laureate. It is an integer and cannot be null.
 
 **Name:** The name of the laureate is stored in the name attribute. It is a string and cannot be null.
 
+**Shelter Id** This is the Id of the Shelter that this Adoptable is located at. It is a integer and cannot be null.
+
+**Breed** The breed attribute states the breed of this cat. It is a string and cannot be null.
+
+**Mixed** The mixed attribute states weather this cat is mixed or not. It is a string and cannot be null.
+
+**Age**
+**Sex**
+**Size**
+**Images**
+**Contact**
+
 ##Organization
 **ID:** The ID is the primary key for each unique Laureate. It is an integer and cannot be null.
 
 **Name:** The name of the laureate is stored in the name attribute. It is a string and cannot be null.
+
+**Address1**
+**Address2**
+**City**
+**State**
+**Zip**
+**Country**
+**Latitude**
+**Longitude**
+**Phone**
+**Fax**
+**Email**
