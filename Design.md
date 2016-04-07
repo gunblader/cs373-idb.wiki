@@ -14,13 +14,27 @@ Here is the [Cats Galore Apiary API](http://docs.catsgalore1.apiary.io/#referenc
 
 ## Flask and SQLAlchemy
 
-The two main tools used to create the the API for CatsGalore were Flask and SQLAlchemy. Models were build in SQLAlchemy. Then Flask was used to create routes with attached functions which processed data. An example is provided below.
+The two main tools used to create the API for CatsGalore were Flask and SQLAlchemy. Models were build in SQLAlchemy, and ultimately populated to the database. Then Flask was used to create routes with attached functions which grabs data from the database in the instances of the models. This makes for an effortless way to retrieve rows/data from the database. For each model a to_json() method was written in order to create a dict of the information that is in the instance of the model. This dictionary can then be converted into JSON using jsonify.
+
+An example is provided below.
 
 @app.route('/api/example', methods = ['GET'])
 def example_api():
-    # Do some work here to get the data from the database
-    # Put that info into a dict d
-    return jsonify(d)
+    page = request.args.get('page')
+    page_size = request.args.get('page_size')
+    if page is None:
+        page = 0
+    else:
+	page = int(page)
+    if page_size is None:
+	page_size = 5
+    else:
+	page_size = int(page_size)
+
+    beginning = page*page_size
+    results = MyModel.query.limit(page_size).offset(beginning)
+    results = update_breeds(convert_to_json(results))
+    return jsonify(results=results)
 
 This will return the results in JSON format so they can be easily used by the caller. Note that paging/pagination is also available when needed. The default values are set to default page of 0 and the page size is 5. If it is available it is appended in one of the following ways:
 * yoururl/api/example (page is 0, page_size is 5)
