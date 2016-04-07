@@ -2,7 +2,7 @@
 
 #RESTful API
 
-The Cats Galore RESTful API offers a handful of calls to get information on Breeds, Adoptables, and Adoption Organizations. There are three main models which are returned in JSON format. These include Breed, Adoptable, and Organization. Each follows the same format and will include the same attributes, if no information was available then the field will be "" or 0.
+The Cats Galore RESTful API offers a handful of calls to get information on Breeds, Adoptables, and Adoption Organizations. There are three main models which are returned in JSON format. These include Breed, Adoptable, and Organization. Each follows the same format and will include the same attributes, if no information was available then the field will be "N/A".
 
 ## Apiary
 
@@ -16,13 +16,14 @@ Here is the [Cats Galore Apiary API](http://docs.catsgalore1.apiary.io/#referenc
 
 The two main tools used to create the the API for CatsGalore were Flask and SQLAlchemy. Models were build in SQLAlchemy. Then Flask was used to create routes with attached functions which processed data. An example is provided below.
 
-@app.route('/api/routeforapicall', methods = ['GET'])
-def routeforapicall():
+@app.route('/api/example', methods = ['GET'])
+def example_api():
     # Do some work here to get the data from the database
     # Put that info into a dict d
     return jsonify(d)
 
-This will return the results in JSON format so they can be easily used by the caller. Note that paging/pagination is also available when needed. The default values are 
+This will return the results in JSON format so they can be easily used by the caller. Note that paging/pagination is also available when needed. The default values are set to default page of 0 and the page size is 5. If it is available it is appended in one of the following ways:
+* ddd
 
 ## Breeds
 
