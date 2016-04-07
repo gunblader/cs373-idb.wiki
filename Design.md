@@ -39,10 +39,15 @@ def example_api():
 ```
 
 This will return the results in JSON format so they can be easily used by the caller. Note that paging/pagination is also available when needed. The default values are set to default page of 0 and the page size is 5. If it is available it is appended in one of the following ways:
+
+```
 * yoururl/api/example (page is 0, page_size is 5)
 * yoururl/api/example?page=1 (page is 1, page_size is 5)
 * yoururl/api/example?page_size=10 (page is 0, page_size is 10)
 * yoururl/api/example?page=1&page_size=10 (page is 1, page_size is 10)
+````
+
+Because of the structure of the models some work has to be done in a few cases. When getting a(n) adoptable(s) the breed must be retrieved, this is done by looking in the breedAdoptable table, then using the breed_id(s) of that adoptable to look in the breed table, these breeds are then appended to the adoptable (in the dict) before it is returned. A similar process is also done for getting the image links for an adoptable, an adoptable's id is used to look in the adoptableImage table, then this links are appended to the adoptable. When getting a breed a similar process is executed in order to append the images for the breed. 
 
 ## Breeds
 
