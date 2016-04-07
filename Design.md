@@ -12,6 +12,18 @@ Plenty of information can be found [here](https://apiary.io/how-it-works) and [h
 
 Here is the [Cats Galore Apiary API](http://docs.catsgalore1.apiary.io/#reference).
 
+## Flask and SQLAlchemy
+
+The two main tools used to create the the API for CatsGalore were Flask and SQLAlchemy. Models were build in SQLAlchemy. Then Flask was used to create routes with attached functions which processed data. An example is provided below.
+
+@app.route('/api/routeforapicall', methods = ['GET'])
+def routeforapicall():
+    <Do some work here to get the data from the database>
+    <Put that info into a dict d>
+    return jsonify(d)
+
+This will return the results in JSON format so they can be easily used by the caller. Note that paging is also available when needed by 
+
 ## Breeds
 
 Following are the API calls that pertain to Breeds
