@@ -18,11 +18,11 @@ The two main tools used to create the the API for CatsGalore were Flask and SQLA
 
 @app.route('/api/routeforapicall', methods = ['GET'])
 def routeforapicall():
-    <Do some work here to get the data from the database>
-    <Put that info into a dict d>
+    # Do some work here to get the data from the database
+    # Put that info into a dict d
     return jsonify(d)
 
-This will return the results in JSON format so they can be easily used by the caller. Note that paging is also available when needed by 
+This will return the results in JSON format so they can be easily used by the caller. Note that paging/pagination is also available when needed. The default values are 
 
 ## Breeds
 
