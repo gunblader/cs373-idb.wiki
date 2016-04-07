@@ -47,100 +47,7 @@ Response when valid returns successfully
 `(application/json)`
 
 ```javascript
-{  
-   "breeds":[  
-      {  
-         "description":"Medium sized and muscular cat with a ticked coat and the general appearance of a mountain lionCoat appears iridescent due to its agouti ticking, with bands of color on each hairAlso exists in a Somali variety, which has a  longer coat and furnishings on its ears and tailLarge eyes are surrounded by dark \"eyeliner\" and then another ring of lighter color ",
-         "grooming":"",
-         "hairLength":"medium  |  short",
-         "id":1,
-         "images":[  
-            "http://en.wikipedia.org/wiki/File:Gustav_chocolate.jpg "
-         ],
-         "name":"Abyssinian",
-         "origin":"Egypt",
-         "personality":"active  |  affectionate  |  agenda-driven  |  busy  |  curious  |  intelligent  |  interactive  |  loyal  |  playful  |  social ",
-         "recognitions":"N/A",
-         "shedding":"",
-         "size":"medium",
-         "types":"natural",
-         "weight":"(7.5 to 16) lb  (pounds)",
-         "wikiLink":"http://en.wikipedia.org/wiki/Abyssinian_(cat)"
-      },
-      {  
-         "description":"Large cat with an undomesticated appearance and a naturally short tailTail is generally does not reach its hock, but is at least an inch longCoat may be short and plush or medium longWell muscled with solid bone structureGait, gaze, and size lend to its wild look ",
-         "grooming":"minimal",
-         "hairLength":"long  |  medium  |  short",
-         "id":2,
-         "images":[  
-            "http://www.a-kitty-cats-life.com/american-bobtail.html "
-         ],
-         "name":"American Bobtail",
-         "origin":"United States",
-         "personality":"active  |  affectionate  |  intelligent ",
-         "recognitions":"N/A",
-         "shedding":"",
-         "size":"large",
-         "types":"crossbreed",
-         "weight":"(7 to 15) lb  (pounds)",
-         "wikiLink":"http://en.wikipedia.org/wiki/American_Bobtail"
-      },
-      {  
-         "description":"Medium sized cat with ears that curl out and back into a rosebud positionBorn with straight ears which start to curl back when they are a few days old and finish at about 16 weeksEyes are large and round in shapeCoat may be long or short, and is silky in texture with minimal shedding ",
-         "grooming":"minimal",
-         "hairLength":"long  |  short",
-         "id":3,
-         "images":[  
-            "http://www.catsinfo.com/amcurl.html "
-         ],
-         "name":"American Curl",
-         "origin":"United States",
-         "personality":"affectionate  |  curious  |  energetic  |  inquisitive  |  intelligent  |  social ",
-         "recognitions":"N/A",
-         "shedding":"minimal",
-         "size":"medium",
-         "types":"mutation",
-         "weight":"(6.8 to 11) lb  (pounds)",
-         "wikiLink":"http://en.wikipedia.org/wiki/American_Curl"
-      },
-      {  
-         "description":"Considered medium in size, proportions, musculature, and boningCoat is short, hard, smooth, dense, and requires almost no groomingAdapts to a wide range of living situationsMatures fully at around three or four years of age ",
-         "grooming":"moderate",
-         "hairLength":"short",
-         "id":4,
-         "images":[  
-            "http://www.assetsoflife.com/The-Cat-Place/American_Shorthair_Cat.htm "
-         ],
-         "name":"American Shorthair",
-         "origin":"United States",
-         "personality":"active  |  curious  |  gentle  |  intelligent  |  playful  |  tolerant ",
-         "recognitions":"N/A",
-         "shedding":"minimal",
-         "size":"medium  |  large",
-         "types":"mutation",
-         "weight":"(8 to 15) lb  (pounds)",
-         "wikiLink":"http://en.wikipedia.org/wiki/American_Shorthair"
-      },
-      {  
-         "description":"Medium sized and proportioned cat which has a wiry coatCoat is springy and may be spiked or curly, with the hairs being hooked, crimped, or bentMay require bathing, as it may have sensitive or oily skinReaches full maturity at around age three or four ",
-         "grooming":"minimal",
-         "hairLength":"short",
-         "id":5,
-         "images":[  
-            "http://www.catfacts.org/american-wirehair-cat-facts.htm "
-         ],
-         "name":"American Wirehair",
-         "origin":"United States",
-         "personality":"active  |  affectionate  |  calm  |  gentle  |  inquisitive  |  intelligent  |  loyal  |  playful  |  tolerant ",
-         "recognitions":"N/A",
-         "shedding":"minimal",
-         "size":"medium  |  large",
-         "types":"natural",
-         "weight":"(7.9 to 15) lb  (pounds)",
-         "wikiLink":"http://en.wikipedia.org/wiki/American_Wirehair"
-      }
-   ]
-}
+
 ```
 
 ### Breed
@@ -157,114 +64,7 @@ Response when valid returns successfully
 `(application/json)`
 
 ```javascript
-{
-     "id": 2345,
-     "breed": "Abyssinian",
-     "type": "natural",
-     "size": "medium",
-     "weight": "(7.5 to 16)lb (pounds)",
-     "personality": ["active",
-                     "affectionate",
-                     "agenda-driven",
-                     "busy",
-                     "curious",
-                     "intelligent",
-                     "interactive",
-                     "loyal",
-                     "playful",
-                     "social"],
-     "hair_length": ["medium",
-                     "short"],
-     "origin": "Egypt",
-     "description": ["Medium-sized and muscular cat with a ticked coat and the general appearance of a mountain lion",
-                     "Coat appears iridescent due to its agouti ticking, with bands of color on each hair", "Also exists in a Somali variety, which has a  longer coat and furnishings on its ears and tail",
-                     "Large eyes are surrounded by dark &quot;eyeliner&quot; and then another ring of lighter color"],
-     "temperament": ["active",
-                     "affectionate",
-                     "agenda-driven",
-                     "busy",
-                     "curious", 
-                     "intelligent", 
-                     "interactive", 
-                     "loyal", 
-                     "playful", 
-                     "social"],
-     "history": ["Developed in Egypt in the mid-19th century, despite the reference in the breed&apos;s name to Ethiopia, and ay descend from cats depicted in ancient Egyptian art", 
-                 "Further developed in Great Britain after being brought by soldiers", 
-                 "Known in the United States since first being shown there in 1909, and grew in popularity during the 1930s"],
-     "recognitions": ["The Cat Fanciers&apos; Association, Inc.  (CFA)", 
-                      "The International Cat Association  (TICA)", 
-                      "The Governing Council of the Cat Fancy  (GCCF)", 
-                      "Fédération Internationale Féline  (FIFe)"],
-     "wiki_link": "http://en.wikipedia.org/wiki/Abyssinian_(cat)",
-     "images": ["http://images6.fanpop.com/image/photos/33400000/Cute-Cats-cats-33440930-1280-800.jpg"]
 
-    }
-```
-
-## Adoptables
-
-Following are the API calls that pertain to Adoptables
-
-### List All Adoptables
-
-GET API call to get a list of all Adoptables with paging. The default page is 0 and page size is 5.
-
-`GET http://catsgalore.apiblueprint.org/api/adoptables?page=0&page_size=5`
-
-Response when valid returns successfully
-
-`200`
-
-``Response format
-
-`(application/json)`
-
-```javascript
-[
-    {
-        "id": 45678,
-        "org_id": 7890,
-        "name": "marcos",
-        "breed": "siamese",
-        "breed_id" : 1985,
-        "mixed": "No",
-        "age": "Baby",
-        "sex": "Male",
-        "weight": "5 pounds",
-        "images": ["http://images6.fanpop.com/image/photos/33400000/Cute-Cats-cats-33440930-1280-800.jpg"]
-   },
-   ...
-]
-```
-
-### Adoptable
-
-GET API call to get an adoptables information based on ID.
-
-`GET http://catsgalore.apiblueprint.org/api/adoptables/{adoprable_id}`
-
-Response when valid returns successfully
-
-`200`
-
-``Response format
-
-`(application/json)`
-
-```javascript
-{
-     "id": 45678,
-     "org_id": 7890,
-     "name": "marcos",
-     "breed": "siamese",
-     "breed_id" : 1985,
-     "mixed": "No",
-     "age": "Baby",
-     "sex": "Male",
-     "weight": "5 pounds",
-     "images": ["http://images6.fanpop.com/image/photos/33400000/Cute-Cats-cats-33440930-1280-800.jpg"]
-}
 ```
 
 ### List All Adoptables By Breed
@@ -282,21 +82,7 @@ Response when valid returns successfully
 `(application/json)`
 
 ```javascript
-[
-    {
-        "id": 45678,
-        "org_id": 7890,
-        "name": "marcos",
-        "breed": "siamese",
-        "breed_id" : 1985,
-        "mixed": "No",
-        "age": "Baby",
-        "sex": "Male",
-        "weight": "5 pounds",
-        "images": ["http://images6.fanpop.com/image/photos/33400000/Cute-Cats-cats-33440930-1280-800.jpg"]
-   },
-   ...
-]
+
 ```
 
 ### List All Adoptables By Organization
@@ -314,21 +100,7 @@ Response when valid returns successfully
 `(application/json)`
 
 ```javascript
-[
-    {
-        "id": 45678,
-        "org_id": 7890,
-        "name": "marcos",
-        "breed": "siamese",
-        "breed_id" : 1985,
-        "mixed": "No",
-        "age": "Baby",
-        "sex": "Male",
-        "weight": "5 pounds",
-        "images": ["http://images6.fanpop.com/image/photos/33400000/Cute-Cats-cats-33440930-1280-800.jpg"]
-   },
-   ...
-]
+
 ```
 
 ## Organizations
@@ -350,23 +122,7 @@ Response when valid returns successfully
 `(application/json)`
 
 ```javascript
-[
-    {
-        "id": 45678,
-        "name": "Catastic",
-        "address1": "123 Cat Lane",
-        "address2": "",
-        "city": "Seattle",
-        "state": "Washington",
-        "zip": "98101",
-        "country": "United States",
-        "latitude": 47.6,
-        "longitude": 122.33,
-        "phone": "(281) 330-8004",
-        "fax": "(281) 373-9384",
-        "email": "cutecats@catastic.com"
-    }
-]
+
 ```
 
 ### Organization
@@ -384,18 +140,5 @@ Response when valid returns successfully
 `(application/json)`
 
 ```javascript
-{
-    "id": 45678,
-    "name": "Catastic",
-    "address1": "123 Cat Lane",
-    "address2": "",
-    "city": "Seattle",
-    "state": "Washington",
-    "zip": "98101",
-    "country": "United States",
-    "latitude": 47.6,
-    "longitude": 122.33,
-    "phone": "(281) 330-8004",
-    "fax": "(281) 373-9384",
-    "email": "cutecats@catastic.com"
-}
+
+```
