@@ -18,6 +18,7 @@ The two main tools used to create the API for CatsGalore were Flask and SQLAlche
 
 An example is provided below.
 
+```python
 @app.route('/api/example', methods = ['GET'])
 def example_api():
     page = request.args.get('page')
@@ -35,6 +36,7 @@ def example_api():
     results = MyModel.query.limit(page_size).offset(beginning)
     results = update_breeds(convert_to_json(results))
     return jsonify(results=results)
+```
 
 This will return the results in JSON format so they can be easily used by the caller. Note that paging/pagination is also available when needed. The default values are set to default page of 0 and the page size is 5. If it is available it is appended in one of the following ways:
 * yoururl/api/example (page is 0, page_size is 5)
