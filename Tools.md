@@ -4,7 +4,7 @@
 
 To make your application beautiful, you can find many free web templates online on sites such as [Templated](http://templated.co). Cats Galore!'s front-end used the resources given from the downloaded template and added extra tools and features from [Bootstrap](http://getbootstrap.com) to customize the web pages to our needs. [Font Awesome](https://fortawesome.github.io/Font-Awesome/icons/) and [Flaticon](http://www.flaticon.com) offers a variety of vector icons you can use for free!
 
-In order to create dynamic HTML pages for the second phase of our project, we used Flask's framework to connect back-end information to the front-end. Flask uses [Jinja2](http://jinja.pocoo.org/docs/dev/) as a templating language for Python. This allows us to add some logic into our HTML pages.
+In order to create dynamic HTML pages for the second phase of our project, we used Flask's framework to connect back-end information to the front-end. Flask uses [Jinja2](http://jinja.pocoo.org/docs/dev/) as a templating language for Python. This allows us to add some logic into our HTML pages. Some logics needed included for loops and if statements. Using Jinja2, statements would be formatted be along the lines of: ```{{% for x in adoptables %}} ... {{% endfor %}}``` and ```{{% if x %}} ... {{% endif %}}```. Some other examples of default Jinja delimiters include ```{{ ... }}``` for expressions, ```{{# ... #}}``` for comments, and ```#  ... ##``` for line statements.
 
 ##Back-End
 
