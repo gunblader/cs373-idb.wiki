@@ -3,14 +3,18 @@ We used these two APIs to gather information that we put into our database.
  - Pet Finder API
  - Wolfram Alpha API
 
-The files responsiable for creating and populating the database are:
+The files responsible for creating and populating the database are:
 - pythonwebapp/
   - app
-    * api_call.py
+    * api_calls.py
     * make_db.py
     * models.py
 
-From the samples below you can see that the format, of the response received from Pet Finder is JSON and XML from Wolfram Alpha. JSON is pretty easy to handle. I was able to grab all the data from the JSON response by treating it like a python Dictionary. In make_db.py 
+api_calls.py holds the functions that call out to the APIs and returns the responses.
+models.py holds the schema of the database. This includes the tables, their attributes and the config to connect to the database in truth. We are using flask-sqlalchemy to abstract and manipulate the data.
+make_db.py does all the logic of parsing the responses from the api calls and makes it conform to that models we are using. It then sends all the parsed and formatted data to the database.
+
+From the samples below you can see that the format, of the response received from Pet Finder is JSON and XML from Wolfram Alpha. JSON is pretty easy to handle. I was able to grab all the data from the JSON response by treating it like a python Dictionary. However, to parse the XML, I had to make a custom parser in make_db.py which knows how to look at elements and its attributes.
 
 ### Wolfram Alpha API
 The Wolfram|Alpha Webservice API provides a web-based API allowing the computational and presentation capabilities of Wolfram|Alpha to be integrated into web, mobile, desktop, and enterprise applications.
