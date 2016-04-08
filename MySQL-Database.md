@@ -25,9 +25,7 @@ OUTPUT (WOLFRAM|ALPHA)
 To understand the workings of the API, it is necessary to know some details about Wolfram|Alpha output. The output is divided into rectangular regions called pods, each of which corresponds roughly to one category of result. Each pod has a title ("Input interpretation" is the title of the first pod) and content, which is sometimes further divided into subpods. 
 
 Sample query:
-     ```
-"http://api.wolframalpha.com/v2/query?input=pi&appid=XXXX&input=manx(cat%20breeds)&format=plaintext"
-```
+```"http://api.wolframalpha.com/v2/query?input=pi&appid=XXXX&input=manx(cat%20breeds)&format=plaintext"```
 
 Sample Output:
 ```
