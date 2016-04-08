@@ -6,6 +6,8 @@
 
 **[Models](https://github.com/gunblader/cs373-idb/wiki/Models)**
 
+**[MySQL-Database](https://github.com/gunblader/cs373-idb/wiki/MySQL-Database)**
+
 **[Tools](https://github.com/gunblader/cs373-idb/wiki/Tools)**
 
 **[Hosting](https://github.com/gunblader/cs373-idb/wiki/Hosting)**
