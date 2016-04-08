@@ -4,11 +4,11 @@ We used these two APIs to gather information that we put into our database.
  - Wolfram Alpha API
 
 The files responsiable for creating and populating the database are:
--pythonwebapp/
-  -app
-    *api_call.py
-    *make_db.py
-    *models.py
+- pythonwebapp/
+  - app
+    * api_call.py
+    * make_db.py
+    * models.py
 
 From the samples below you can see that the format, of the response received from Pet Finder is JSON and XML from Wolfram Alpha. JSON is pretty easy to handle. I was able to grab all the data from the JSON response by treating it like a python Dictionary. In make_db.py 
 
