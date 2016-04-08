@@ -17,84 +17,34 @@ Sample query:
 
 Sample Output:
      `<?xml version='1.0' encoding='UTF-8'?>
-<queryresult success='true'
-    error='false'
-    numpods='10'
-    datatypes='CatBreed,Country,WikipediaStats'
-    timedout=''
-    timedoutpods=''
-    timing='2.815'
-    parsetiming='0.23'
-    parsetimedout='false'
-    recalculate=''
-    id='MSPa2701fda21159af841h2000019dc1eb6c36h169d'
-    host='http://www3.wolframalpha.com'
-    server='10'
-    related='http://www3.wolframalpha.com/api/v2/relatedQueries.jsp?id=MSPa2711fda21159af841h2000064cec75168b28a4h&s=10'
-    version='2.6'
-    profile='EnterDoQuery:0.,StartWrap:2.81466'>
- <pod title='Input interpretation'
-     scanner='Identity'
-     id='Input'
-     position='100'
-     error='false'
-     numsubpods='1'>
+<queryresult success='true'error='false'numpods='10'datatypes='CatBreed,Country,WikipediaStats'timedout=''timedoutpods=''timing='2.815'parsetiming='0.23'parsetimedout='false'recalculate=''id='MSPa2701fda21159af841h2000019dc1eb6c36h169d'host='http://www3.wolframalpha.com'server='10'related='http://www3.wolframalpha.com/api/v2/relatedQueries.jsp?id=MSPa2711fda21159af841h2000064cec75168b28a4h&s=10'version='2.6'profile='EnterDoQuery:0.,StartWrap:2.81466'>
+ <pod title='Input interpretation' scanner='Identity' id='Input' position='100' error='false' numsubpods='1'>
   <subpod title=''>
    <plaintext>Manx  (cat breed)</plaintext>
   </subpod>
  </pod>
- <pod title='Alternate names'
-     scanner='Data'
-     id='AlternateNames:CatBreedData'
-     position='200'
-     error='false'
-     numsubpods='1'>
+ <pod title='Alternate names' scanner='Data' id='AlternateNames:CatBreedData' position='200' error='false' numsubpods='1'>
   <subpod title=''>
    <plaintext>Manks  |  Rumpy  |  Stubbin</plaintext>
   </subpod>
  </pod>
- <pod title='Image'
-     scanner='Data'
-     id='Image:CatBreedData'
-     position='300'
-     error='false'
-     numsubpods='1'>
+ <pod title='Image' scanner='Data' id='Image:CatBreedData' position='300' error='false' numsubpods='1'>
   <subpod title=''>
    <imagesource>http://www.catencylopedia.com/MANXCAT.htm</imagesource>
    <plaintext></plaintext>
   </subpod>
  </pod>
- <pod title='Properties'
-     scanner='Data'
-     id='Properties:CatBreedData'
-     position='400'
-     error='false'
-     numsubpods='1'>
+ <pod title='Properties' scanner='Data' id='Properties:CatBreedData' position='400' error='false' numsubpods='1'>
   <subpod title=''>
-   <plaintext>type of breed | mutation
-size | medium
-weight | (7.7 to 12) lb  (pounds)
-hair length | long  |  medium  |  short
-shedding | minimal
-grooming | minimal
-origin | Isle of Man</plaintext>
+   <plaintext>type of breed | mutation size | medium weight | (7.7 to 12) lb  (pounds) hair length | long  |  medium  |  short shedding | minimal grooming | minimal origin | Isle of Man</plaintext>
   </subpod>
   <states count='1'>
-   <state name='Show metric'
-       input='Properties:CatBreedData__Show metric' />
+   <state name='Show metric'   input='Properties:CatBreedData__Show metric' />
   </states>
  </pod>
- <pod title='Description'
-     scanner='Data'
-     id='Description:CatBreedData'
-     position='500'
-     error='false'
-     numsubpods='1'>
+ <pod title='Description' scanner='Data' id='Description:CatBreedData' position='500' error='false' numsubpods='1'>
   <subpod title=''>
-   <plaintext>Round cat that is often born tailless
-Fur is short and dense, with harder guard hairs that give a glossy look
-Tail can be entirely missing to normal length
-Long hind legs give it a hopping gait</plaintext>
+   <plaintext>Round cat that is often born tailless Fur is short and dense, with harder guard hairs that give a glossy look Tail can be entirely missing to normal length Long hind legs give it a hopping gait</plaintext>
   </subpod>
  </pod>
  ....
