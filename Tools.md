@@ -6,6 +6,24 @@ To make your application beautiful, you can find many free web templates online 
 
 In order to create dynamic HTML pages for the second phase of our project, we used Flask's framework to connect back-end information to the front-end. Flask uses [Jinja2](http://jinja.pocoo.org/docs/dev/) as a templating language for Python. This allows us to add some logic into our HTML pages. Some logics needed included for loops and if statements. Using Jinja2, statements would be formatted be along the lines of: <br/>```{{% for x in adoptables %}} ... {{% endfor %}}``` and ```{{% if x %}} ... {{% endif %}}```.<br/>Some other examples of default Jinja delimiters include <br/>```{{ ... }}``` for expressions,<br/> ```{{# ... #}}``` for comments, and<br/>```#  ... ##``` for line statements.
 
+In order to grab the information needed from the database to use in the front-end, we had to pass in the information from our <b>app.py</b> file. This file contains routes for the project for links that provide information. In order to pass in database information for the template of each model's use, we had to read the JSON file as a dictionary before passing it to the template files. Here is an example of how it may look:
+```
+@app.route('/breeds')
+@app.route('/breeds/<breed>')
+def breeds(breed=None):
+    if breed is not None:
+    	url = "http://catsgalore.me/api/breeds/" + breed
+    	response = urllib.urlopen(url)
+    	data1 = json.loads(response.read())
+        return render_template('models/breed.html', breed=data['breed'] )
+    else:
+    	url = "http://catsgalore.me/api/breeds/"
+    	response = urllib.urlopen(url)
+    	data = json.loads(response.read())
+    return render_template('breeds.html', breeds=data['breeds'])
+```
+As you can see, the URLs link to the JSON information of our breeds database. Passing in the breed's ID gives us the information of the specific breed we want to work with. ```json.loads(response.read())``` allows the HTML file to dynamically access specific information of the breed by reading it a dictionary. When rendering the template of the HTML file, ```breed=data['breed']``` passes in the dictionary's data. Now, you can use Jinja2's deliminators to dynamically update the information for the breed to show up on the page correctly. By making the pages dynamic, we do not need to make infinite HTML pages for each specific breed, organization, and adoptable.
+
 ##Back-End
 
 ####Installing and Setting up Flask
