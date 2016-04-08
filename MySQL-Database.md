@@ -25,10 +25,13 @@ OUTPUT (WOLFRAM|ALPHA)
 To understand the workings of the API, it is necessary to know some details about Wolfram|Alpha output. The output is divided into rectangular regions called pods, each of which corresponds roughly to one category of result. Each pod has a title ("Input interpretation" is the title of the first pod) and content, which is sometimes further divided into subpods. 
 
 Sample query:
-     `"http://api.wolframalpha.com/v2/query?input=pi&appid=XXXX&input=manx(cat%20breeds)&format=plaintext"`
+     ```
+"http://api.wolframalpha.com/v2/query?input=pi&appid=XXXX&input=manx(cat%20breeds)&format=plaintext"
+```
 
 Sample Output:
-     `<?xml version='1.0' encoding='UTF-8'?>
+```
+<?xml version='1.0' encoding='UTF-8'?>
 <queryresult success='true'error='false'numpods='10'datatypes='CatBreed,Country,WikipediaStats'timedout=''timedoutpods=''timing='2.815'parsetiming='0.23'parsetimedout='false'recalculate=''id='MSPa2701fda21159af841h2000019dc1eb6c36h169d'host='http://www3.wolframalpha.com'server='10'related='http://www3.wolframalpha.com/api/v2/relatedQueries.jsp?id=MSPa2711fda21159af841h2000064cec75168b28a4h&s=10'version='2.6'profile='EnterDoQuery:0.,StartWrap:2.81466'>
  <pod title='Input interpretation' scanner='Identity' id='Input' position='100' error='false' numsubpods='1'>
   <subpod title=''>
@@ -62,7 +65,8 @@ Sample Output:
  ....
  ....
  ....
-</queryresult>`
+</queryresult>
+```
 
 
 ### Pet Finder API
