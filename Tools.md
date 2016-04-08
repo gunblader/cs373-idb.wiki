@@ -22,7 +22,7 @@ def breeds(breed=None):
     	data = json.loads(response.read())
     return render_template('breeds.html', breeds=data['breeds'])
 ```
-As you can see, the URLs link to the JSON information of our breeds database. Passing in the breed's ID gives us the information of the specific breed we want to work with. ```json.loads(response.read())``` allows the HTML file to dynamically access specific information of the breed by reading it a dictionary. When rendering the template of the HTML file, ```breed=data['breed']``` passes in the dictionary's data. Now, you can use Jinja2's deliminators to dynamically update the information for the breed to show up on the page correctly. By making the pages dynamic, we do not need to make infinite HTML pages for each specific breed, organization, and adoptable.
+As you can see, the URLs link to the JSON information of our breeds database. Passing in the breed's ID gives us the information of the specific breed we want to work with. As I mentioned earlier, ```json.loads(response.read())``` allows the HTML file to dynamically access specific information of the breed by reading it as a dictionary. When rendering the template of the HTML file, ```breed=data['breed']``` passes in the dictionary's data. Now, you can use Jinja2's deliminators to dynamically update the information for the breed to show up on the page correctly. By making the pages dynamic, we do not need to make infinite HTML pages for each specific breed, organization, and adoptable.
 
 ##Back-End
 
