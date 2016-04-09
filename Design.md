@@ -200,6 +200,218 @@ Response when valid returns successfully
 }
 ```
 
+### List All Adoptables
+
+GET API call to get a list of all Adoptables with paging. The default page is 0 and page size is 5. There is no default Breed.
+
+`GET http://catsgalore.apiblueprint.org/api/adoptables?page=0&page_size=5`
+
+Response when valid returns successfully
+
+`200`
+
+``Response format
+
+`(application/json)`
+
+```javascript
+{  
+   "adoptables":[  
+      {  
+         "age":"Young",
+         "breed_ids":[  
+            4
+         ],
+         "breeds":[  
+            "American Shorthair"
+         ],
+         "id":1,
+         "images":[  
+            "http://photos.petfinder.com/photos/pets/24032340/1/?bust=1458098846&width=60&-pnt.jpg",
+            "http://photos.petfinder.com/photos/pets/24032340/1/?bust=1458098846&width=95&-fpm.jpg",
+            "http://photos.petfinder.com/photos/pets/24032340/1/?bust=1458098846&width=500&-x.jpg",
+            "http://photos.petfinder.com/photos/pets/24032340/1/?bust=1458098846&width=300&-pn.jpg",
+            "http://photos.petfinder.com/photos/pets/24032340/1/?bust=1458098846&width=50&-t.jpg",
+            "http://photos.petfinder.com/photos/pets/24032340/3/?bust=1457765469&width=60&-pnt.jpg",
+            "http://photos.petfinder.com/photos/pets/24032340/3/?bust=1457765469&width=95&-fpm.jpg",
+            "http://photos.petfinder.com/photos/pets/24032340/3/?bust=1457765469&width=500&-x.jpg",
+            "http://photos.petfinder.com/photos/pets/24032340/3/?bust=1457765469&width=300&-pn.jpg",
+            "http://photos.petfinder.com/photos/pets/24032340/3/?bust=1457765469&width=50&-t.jpg"
+         ],
+         "mixed":"yes",
+         "name":"Sugar",
+         "org_id":1,
+         "sex":"F",
+         "size":"M"
+      },
+      {  
+         "age":"Adult",
+         "breed_ids":[  
+
+         ],
+         "breeds":[  
+
+         ],
+         "id":2,
+         "images":[  
+            "http://photos.petfinder.com/photos/pets/18620340/1/?bust=1388472340&width=60&-pnt.jpg",
+            "http://photos.petfinder.com/photos/pets/18620340/1/?bust=1388472340&width=95&-fpm.jpg",
+            "http://photos.petfinder.com/photos/pets/18620340/1/?bust=1388472340&width=500&-x.jpg",
+            "http://photos.petfinder.com/photos/pets/18620340/1/?bust=1388472340&width=300&-pn.jpg",
+            "http://photos.petfinder.com/photos/pets/18620340/1/?bust=1388472340&width=50&-t.jpg",
+            "http://photos.petfinder.com/photos/pets/18620340/2/?bust=1388472340&width=60&-pnt.jpg",
+            "http://photos.petfinder.com/photos/pets/18620340/2/?bust=1388472340&width=95&-fpm.jpg",
+            "http://photos.petfinder.com/photos/pets/18620340/2/?bust=1388472340&width=500&-x.jpg",
+            "http://photos.petfinder.com/photos/pets/18620340/2/?bust=1388472340&width=300&-pn.jpg",
+            "http://photos.petfinder.com/photos/pets/18620340/2/?bust=1388472340&width=50&-t.jpg"
+         ],
+         "mixed":"no",
+         "name":"Andre",
+         "org_id":2,
+         "sex":"M",
+         "size":"L"
+      },
+      {  
+         "age":"Young",
+         "breed_ids":[  
+
+         ],
+         "breeds":[  
+
+         ],
+         "id":3,
+         "images":[  
+            "http://photos.petfinder.com/photos/pets/18620358/1/?bust=1388472354&width=60&-pnt.jpg",
+            "http://photos.petfinder.com/photos/pets/18620358/1/?bust=1388472354&width=95&-fpm.jpg",
+            "http://photos.petfinder.com/photos/pets/18620358/1/?bust=1388472354&width=500&-x.jpg",
+            "http://photos.petfinder.com/photos/pets/18620358/1/?bust=1388472354&width=300&-pn.jpg",
+            "http://photos.petfinder.com/photos/pets/18620358/1/?bust=1388472354&width=50&-t.jpg",
+            "http://photos.petfinder.com/photos/pets/18620358/2/?bust=1388472354&width=60&-pnt.jpg",
+            "http://photos.petfinder.com/photos/pets/18620358/2/?bust=1388472354&width=95&-fpm.jpg",
+            "http://photos.petfinder.com/photos/pets/18620358/2/?bust=1388472354&width=500&-x.jpg",
+            "http://photos.petfinder.com/photos/pets/18620358/2/?bust=1388472354&width=300&-pn.jpg",
+            "http://photos.petfinder.com/photos/pets/18620358/2/?bust=1388472354&width=50&-t.jpg",
+            "http://photos.petfinder.com/photos/pets/18620358/3/?bust=1388472355&width=60&-pnt.jpg",
+            "http://photos.petfinder.com/photos/pets/18620358/3/?bust=1388472355&width=95&-fpm.jpg",
+            "http://photos.petfinder.com/photos/pets/18620358/3/?bust=1388472355&width=500&-x.jpg",
+            "http://photos.petfinder.com/photos/pets/18620358/3/?bust=1388472355&width=300&-pn.jpg",
+            "http://photos.petfinder.com/photos/pets/18620358/3/?bust=1388472355&width=50&-t.jpg"
+         ],
+         "mixed":"no",
+         "name":"Smudge",
+         "org_id":2,
+         "sex":"M",
+         "size":"M"
+      },
+      {  
+         "age":"Young",
+         "breed_ids":[  
+
+         ],
+         "breeds":[  
+
+         ],
+         "id":4,
+         "images":[  
+            "http://photos.petfinder.com/photos/pets/18620394/1/?bust=1302357982&width=60&-pnt.jpg",
+            "http://photos.petfinder.com/photos/pets/18620394/1/?bust=1302357982&width=95&-fpm.jpg",
+            "http://photos.petfinder.com/photos/pets/18620394/1/?bust=1302357982&width=500&-x.jpg",
+            "http://photos.petfinder.com/photos/pets/18620394/1/?bust=1302357982&width=300&-pn.jpg",
+            "http://photos.petfinder.com/photos/pets/18620394/1/?bust=1302357982&width=50&-t.jpg",
+            "http://photos.petfinder.com/photos/pets/18620394/2/?bust=1302357982&width=60&-pnt.jpg",
+            "http://photos.petfinder.com/photos/pets/18620394/2/?bust=1302357982&width=95&-fpm.jpg",
+            "http://photos.petfinder.com/photos/pets/18620394/2/?bust=1302357982&width=500&-x.jpg",
+            "http://photos.petfinder.com/photos/pets/18620394/2/?bust=1302357982&width=300&-pn.jpg",
+            "http://photos.petfinder.com/photos/pets/18620394/2/?bust=1302357982&width=50&-t.jpg"
+         ],
+         "mixed":"no",
+         "name":"Gabby",
+         "org_id":2,
+         "sex":"F",
+         "size":"M"
+      },
+      {  
+         "age":"Adult",
+         "breed_ids":[  
+
+         ],
+         "breeds":[  
+
+         ],
+         "id":5,
+         "images":[  
+            "http://photos.petfinder.com/photos/pets/18620397/1/?bust=1328683650&width=60&-pnt.jpg",
+            "http://photos.petfinder.com/photos/pets/18620397/1/?bust=1328683650&width=95&-fpm.jpg",
+            "http://photos.petfinder.com/photos/pets/18620397/1/?bust=1328683650&width=500&-x.jpg",
+            "http://photos.petfinder.com/photos/pets/18620397/1/?bust=1328683650&width=300&-pn.jpg",
+            "http://photos.petfinder.com/photos/pets/18620397/1/?bust=1328683650&width=50&-t.jpg",
+            "http://photos.petfinder.com/photos/pets/18620397/2/?bust=1328683650&width=60&-pnt.jpg",
+            "http://photos.petfinder.com/photos/pets/18620397/2/?bust=1328683650&width=95&-fpm.jpg",
+            "http://photos.petfinder.com/photos/pets/18620397/2/?bust=1328683650&width=500&-x.jpg",
+            "http://photos.petfinder.com/photos/pets/18620397/2/?bust=1328683650&width=300&-pn.jpg",
+            "http://photos.petfinder.com/photos/pets/18620397/2/?bust=1328683650&width=50&-t.jpg",
+            "http://photos.petfinder.com/photos/pets/18620397/3/?bust=1328683650&width=60&-pnt.jpg",
+            "http://photos.petfinder.com/photos/pets/18620397/3/?bust=1328683650&width=95&-fpm.jpg",
+            "http://photos.petfinder.com/photos/pets/18620397/3/?bust=1328683650&width=500&-x.jpg",
+            "http://photos.petfinder.com/photos/pets/18620397/3/?bust=1328683650&width=300&-pn.jpg",
+            "http://photos.petfinder.com/photos/pets/18620397/3/?bust=1328683650&width=50&-t.jpg"
+         ],
+         "mixed":"no",
+         "name":"Cutie Pie",
+         "org_id":2,
+         "sex":"F",
+         "size":"M"
+      }
+   ]
+}
+```
+
+### Adoptable
+
+GET API call to get an adoptable by id.
+
+`GET http://catsgalore.apiblueprint.org/api/adoptables/{adoptable_id}`
+
+Response when valid returns successfully
+
+`200`
+
+``Response format
+
+`(application/json)`
+
+```javascript
+{  
+   "adoptable":{  
+      "age":"Young",
+      "breed_ids":[  
+         4
+      ],
+      "breeds":[  
+         "American Shorthair"
+      ],
+      "id":1,
+      "images":[  
+         "http://photos.petfinder.com/photos/pets/24032340/1/?bust=1458098846&width=60&-pnt.jpg",
+         "http://photos.petfinder.com/photos/pets/24032340/1/?bust=1458098846&width=95&-fpm.jpg",
+         "http://photos.petfinder.com/photos/pets/24032340/1/?bust=1458098846&width=500&-x.jpg",
+         "http://photos.petfinder.com/photos/pets/24032340/1/?bust=1458098846&width=300&-pn.jpg",
+         "http://photos.petfinder.com/photos/pets/24032340/1/?bust=1458098846&width=50&-t.jpg",
+         "http://photos.petfinder.com/photos/pets/24032340/3/?bust=1457765469&width=60&-pnt.jpg",
+         "http://photos.petfinder.com/photos/pets/24032340/3/?bust=1457765469&width=95&-fpm.jpg",
+         "http://photos.petfinder.com/photos/pets/24032340/3/?bust=1457765469&width=500&-x.jpg",
+         "http://photos.petfinder.com/photos/pets/24032340/3/?bust=1457765469&width=300&-pn.jpg",
+         "http://photos.petfinder.com/photos/pets/24032340/3/?bust=1457765469&width=50&-t.jpg"
+      ],
+      "mixed":"yes",
+      "name":"Sugar",
+      "org_id":1,
+      "sex":"F",
+      "size":"M"
+   }
+}
+```
+
 ### List All Adoptables By Breed
 
 GET API call to get a list of all Adoptables by Breed with paging. The default page is 0 and page size is 5. There is no default Breed.
@@ -215,7 +427,133 @@ Response when valid returns successfully
 `(application/json)`
 
 ```javascript
-
+{  
+   "adoptables":[  
+      {  
+         "age":"Young",
+         "breed_ids":[  
+            4
+         ],
+         "breeds":[  
+            "American Shorthair"
+         ],
+         "id":1,
+         "images":[  
+            "http://photos.petfinder.com/photos/pets/24032340/1/?bust=1458098846&width=60&-pnt.jpg",
+            "http://photos.petfinder.com/photos/pets/24032340/1/?bust=1458098846&width=95&-fpm.jpg",
+            "http://photos.petfinder.com/photos/pets/24032340/1/?bust=1458098846&width=500&-x.jpg",
+            "http://photos.petfinder.com/photos/pets/24032340/1/?bust=1458098846&width=300&-pn.jpg",
+            "http://photos.petfinder.com/photos/pets/24032340/1/?bust=1458098846&width=50&-t.jpg",
+            "http://photos.petfinder.com/photos/pets/24032340/3/?bust=1457765469&width=60&-pnt.jpg",
+            "http://photos.petfinder.com/photos/pets/24032340/3/?bust=1457765469&width=95&-fpm.jpg",
+            "http://photos.petfinder.com/photos/pets/24032340/3/?bust=1457765469&width=500&-x.jpg",
+            "http://photos.petfinder.com/photos/pets/24032340/3/?bust=1457765469&width=300&-pn.jpg",
+            "http://photos.petfinder.com/photos/pets/24032340/3/?bust=1457765469&width=50&-t.jpg"
+         ],
+         "mixed":"yes",
+         "name":"Sugar",
+         "org_id":1,
+         "sex":"F",
+         "size":"M"
+      },
+      {  
+         "age":"Baby",
+         "breed_ids":[  
+            4
+         ],
+         "breeds":[  
+            "American Shorthair"
+         ],
+         "id":80,
+         "images":[  
+            "http://photos.petfinder.com/photos/pets/33675795/1/?bust=1446445802&width=60&-pnt.jpg",
+            "http://photos.petfinder.com/photos/pets/33675795/1/?bust=1446445802&width=95&-fpm.jpg",
+            "http://photos.petfinder.com/photos/pets/33675795/1/?bust=1446445802&width=500&-x.jpg",
+            "http://photos.petfinder.com/photos/pets/33675795/1/?bust=1446445802&width=300&-pn.jpg",
+            "http://photos.petfinder.com/photos/pets/33675795/1/?bust=1446445802&width=50&-t.jpg",
+            "http://photos.petfinder.com/photos/pets/33675795/2/?bust=1446445803&width=60&-pnt.jpg",
+            "http://photos.petfinder.com/photos/pets/33675795/2/?bust=1446445803&width=95&-fpm.jpg",
+            "http://photos.petfinder.com/photos/pets/33675795/2/?bust=1446445803&width=500&-x.jpg",
+            "http://photos.petfinder.com/photos/pets/33675795/2/?bust=1446445803&width=300&-pn.jpg",
+            "http://photos.petfinder.com/photos/pets/33675795/2/?bust=1446445803&width=50&-t.jpg",
+            "http://photos.petfinder.com/photos/pets/33675795/3/?bust=1446445803&width=60&-pnt.jpg",
+            "http://photos.petfinder.com/photos/pets/33675795/3/?bust=1446445803&width=95&-fpm.jpg",
+            "http://photos.petfinder.com/photos/pets/33675795/3/?bust=1446445803&width=500&-x.jpg",
+            "http://photos.petfinder.com/photos/pets/33675795/3/?bust=1446445803&width=300&-pn.jpg",
+            "http://photos.petfinder.com/photos/pets/33675795/3/?bust=1446445803&width=50&-t.jpg"
+         ],
+         "mixed":"yes",
+         "name":"PacMan",
+         "org_id":2,
+         "sex":"M",
+         "size":"S"
+      },
+      {  
+         "age":"Young",
+         "breed_ids":[  
+            4
+         ],
+         "breeds":[  
+            "American Shorthair"
+         ],
+         "id":89,
+         "images":[  
+            "http://photos.petfinder.com/photos/pets/34150625/1/?bust=1451802622&width=60&-pnt.jpg",
+            "http://photos.petfinder.com/photos/pets/34150625/1/?bust=1451802622&width=95&-fpm.jpg",
+            "http://photos.petfinder.com/photos/pets/34150625/1/?bust=1451802622&width=500&-x.jpg",
+            "http://photos.petfinder.com/photos/pets/34150625/1/?bust=1451802622&width=300&-pn.jpg",
+            "http://photos.petfinder.com/photos/pets/34150625/1/?bust=1451802622&width=50&-t.jpg",
+            "http://photos.petfinder.com/photos/pets/34150625/2/?bust=1451802622&width=60&-pnt.jpg",
+            "http://photos.petfinder.com/photos/pets/34150625/2/?bust=1451802622&width=95&-fpm.jpg",
+            "http://photos.petfinder.com/photos/pets/34150625/2/?bust=1451802622&width=500&-x.jpg",
+            "http://photos.petfinder.com/photos/pets/34150625/2/?bust=1451802622&width=300&-pn.jpg",
+            "http://photos.petfinder.com/photos/pets/34150625/2/?bust=1451802622&width=50&-t.jpg",
+            "http://photos.petfinder.com/photos/pets/34150625/3/?bust=1451802623&width=60&-pnt.jpg",
+            "http://photos.petfinder.com/photos/pets/34150625/3/?bust=1451802623&width=95&-fpm.jpg",
+            "http://photos.petfinder.com/photos/pets/34150625/3/?bust=1451802623&width=500&-x.jpg",
+            "http://photos.petfinder.com/photos/pets/34150625/3/?bust=1451802623&width=300&-pn.jpg",
+            "http://photos.petfinder.com/photos/pets/34150625/3/?bust=1451802623&width=50&-t.jpg"
+         ],
+         "mixed":"yes",
+         "name":"Sugar Ray",
+         "org_id":2,
+         "sex":"M",
+         "size":"M"
+      },
+      {  
+         "age":"Adult",
+         "breed_ids":[  
+            4
+         ],
+         "breeds":[  
+            "American Shorthair"
+         ],
+         "id":94,
+         "images":[  
+            "http://photos.petfinder.com/photos/pets/34323757/1/?bust=1457072991&width=60&-pnt.jpg",
+            "http://photos.petfinder.com/photos/pets/34323757/1/?bust=1457072991&width=95&-fpm.jpg",
+            "http://photos.petfinder.com/photos/pets/34323757/1/?bust=1457072991&width=500&-x.jpg",
+            "http://photos.petfinder.com/photos/pets/34323757/1/?bust=1457072991&width=300&-pn.jpg",
+            "http://photos.petfinder.com/photos/pets/34323757/1/?bust=1457072991&width=50&-t.jpg",
+            "http://photos.petfinder.com/photos/pets/34323757/2/?bust=1457072992&width=60&-pnt.jpg",
+            "http://photos.petfinder.com/photos/pets/34323757/2/?bust=1457072992&width=95&-fpm.jpg",
+            "http://photos.petfinder.com/photos/pets/34323757/2/?bust=1457072992&width=500&-x.jpg",
+            "http://photos.petfinder.com/photos/pets/34323757/2/?bust=1457072992&width=300&-pn.jpg",
+            "http://photos.petfinder.com/photos/pets/34323757/2/?bust=1457072992&width=50&-t.jpg",
+            "http://photos.petfinder.com/photos/pets/34323757/3/?bust=1457072993&width=60&-pnt.jpg",
+            "http://photos.petfinder.com/photos/pets/34323757/3/?bust=1457072993&width=95&-fpm.jpg",
+            "http://photos.petfinder.com/photos/pets/34323757/3/?bust=1457072993&width=500&-x.jpg",
+            "http://photos.petfinder.com/photos/pets/34323757/3/?bust=1457072993&width=300&-pn.jpg",
+            "http://photos.petfinder.com/photos/pets/34323757/3/?bust=1457072993&width=50&-t.jpg"
+         ],
+         "mixed":"yes",
+         "name":"Bert",
+         "org_id":2,
+         "sex":"M",
+         "size":"M"
+      }
+   ]
+}
 ```
 
 ### List All Adoptables By Organization
@@ -233,7 +571,37 @@ Response when valid returns successfully
 `(application/json)`
 
 ```javascript
-
+{  
+   "adoptables":[  
+      {  
+         "age":"Young",
+         "breed_ids":[  
+            4
+         ],
+         "breeds":[  
+            "American Shorthair"
+         ],
+         "id":1,
+         "images":[  
+            "http://photos.petfinder.com/photos/pets/24032340/1/?bust=1458098846&width=60&-pnt.jpg",
+            "http://photos.petfinder.com/photos/pets/24032340/1/?bust=1458098846&width=95&-fpm.jpg",
+            "http://photos.petfinder.com/photos/pets/24032340/1/?bust=1458098846&width=500&-x.jpg",
+            "http://photos.petfinder.com/photos/pets/24032340/1/?bust=1458098846&width=300&-pn.jpg",
+            "http://photos.petfinder.com/photos/pets/24032340/1/?bust=1458098846&width=50&-t.jpg",
+            "http://photos.petfinder.com/photos/pets/24032340/3/?bust=1457765469&width=60&-pnt.jpg",
+            "http://photos.petfinder.com/photos/pets/24032340/3/?bust=1457765469&width=95&-fpm.jpg",
+            "http://photos.petfinder.com/photos/pets/24032340/3/?bust=1457765469&width=500&-x.jpg",
+            "http://photos.petfinder.com/photos/pets/24032340/3/?bust=1457765469&width=300&-pn.jpg",
+            "http://photos.petfinder.com/photos/pets/24032340/3/?bust=1457765469&width=50&-t.jpg"
+         ],
+         "mixed":"yes",
+         "name":"Sugar",
+         "org_id":1,
+         "sex":"F",
+         "size":"M"
+      }
+   ]
+}
 ```
 
 ## Organizations
@@ -255,12 +623,100 @@ Response when valid returns successfully
 `(application/json)`
 
 ```javascript
-
+ {
+          "organizations": [
+            {
+              "address1": "N/A", 
+              "address2": "N/A", 
+              "city": "San Antonio", 
+              "country": "N/A", 
+              "description": "N/A", 
+              "email": "HydeParkRescue@gmail.com", 
+              "fax": "2103202956", 
+              "id": 1, 
+              "latitude": 0.0, 
+              "longitude": 0.0, 
+              "name": "HydeParkRescue@gmail.com", 
+              "phone": "210-218-9289  ", 
+              "postalCode": "78751", 
+              "state": "TX", 
+              "url": "0"
+            }, 
+            {
+              "address1": "P.O. Box 13474", 
+              "address2": "N/A", 
+              "city": "Austin", 
+              "country": "N/A", 
+              "description": "N/A", 
+              "email": "loveasiamese@yahoo.com", 
+              "fax": "512-861-2342", 
+              "id": 2, 
+              "latitude": 0.0, 
+              "longitude": 0.0, 
+              "name": "loveasiamese@yahoo.com", 
+              "phone": "512-354-7875  ", 
+              "postalCode": "78711", 
+              "state": "TX", 
+              "url": "0"
+            }, 
+            {
+              "address1": "N/A", 
+              "address2": "N/A", 
+              "city": "Austin", 
+              "country": "N/A", 
+              "description": "N/A", 
+              "email": "pjleisch@gmail.com", 
+              "fax": "N/A", 
+              "id": 3, 
+              "latitude": 0.0, 
+              "longitude": 0.0, 
+              "name": "Penny Leisch", 
+              "phone": "602-738-5568", 
+              "postalCode": "78708", 
+              "state": "TX", 
+              "url": "0"
+            }, 
+            {
+              "address1": "7201 Levander Loop", 
+              "address2": "N/A", 
+              "city": "Austin", 
+              "country": "N/A", 
+              "description": "N/A", 
+              "email": "animal.customerservice@austintexas.gov", 
+              "fax": "(512)-978-0616", 
+              "id": 4, 
+              "latitude": 0.0, 
+              "longitude": 0.0, 
+              "name": "animal.customerservice@austintexas.gov", 
+              "phone": "(512)-978-0500 ", 
+              "postalCode": "78702", 
+              "state": "TX", 
+              "url": "0"
+            }, 
+            {
+              "address1": "All of our animals are fostered in homes", 
+              "address2": "N/A", 
+              "city": "Austin", 
+              "country": "N/A", 
+              "description": "N/A", 
+              "email": "JacksPackTX@aol.com", 
+              "fax": "N/A", 
+              "id": 5, 
+              "latitude": 0.0, 
+              "longitude": 0.0, 
+              "name": "JacksPackTX@aol.com", 
+              "phone": "Please email.", 
+              "postalCode": "78704", 
+              "state": "TX", 
+              "url": "0"
+            }
+          ]
+        }
 ```
 
 ### Organization
 
-GET API call to get an Organizatioon.
+GET API call to get an Organization.
 
 `GET http://catsgalore.apiblueprint.org/api/organizations/{org_id}`
 
@@ -273,5 +729,44 @@ Response when valid returns successfully
 `(application/json)`
 
 ```javascript
+{
+          "organization": {
+            "address1": "N/A", 
+            "address2": "N/A", 
+            "city": "San Antonio", 
+            "country": "N/A", 
+            "description": "N/A", 
+            "email": "HydeParkRescue@gmail.com", 
+            "fax": "2103202956", 
+            "id": 1, 
+            "latitude": 0.0, 
+            "longitude": 0.0, 
+            "name": "HydeParkRescue@gmail.com", 
+            "phone": "210-218-9289  ", 
+            "postalCode": "78751", 
+            "state": "TX", 
+            "url": "0"
+          }
+        }
+```
 
+
+### Organization
+
+GET API call to run and return the results of the unit tests.
+
+`GET http://catsgalore.apiblueprint.org/api/runtests`
+
+Response when valid returns successfully
+
+`200`
+
+``Response format
+
+`(application/json)`
+
+```javascript
+{  
+   "results":"----------------------------------------------------------------------<br />Ran 25 tests in 6.653s"
+}
 ```
