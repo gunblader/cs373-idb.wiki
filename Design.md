@@ -68,7 +68,100 @@ Response when valid returns successfully
 `(application/json)`
 
 ```javascript
-
+{  
+   "breeds":[  
+      {  
+         "description":"Medium sized and muscular cat with a ticked coat and the general appearance of a mountain lionCoat appears iridescent due to its agouti ticking, with bands of color on each hairAlso exists in a Somali variety, which has a  longer coat and furnishings on its ears and tailLarge eyes are surrounded by dark \"eyeliner\" and then another ring of lighter color ",
+         "grooming":"",
+         "hairLength":"medium  |  short",
+         "id":1,
+         "images":[  
+            "http://en.wikipedia.org/wiki/File:Gustav_chocolate.jpg "
+         ],
+         "name":"Abyssinian",
+         "origin":"Egypt",
+         "personality":"active  |  affectionate  |  agenda-driven  |  busy  |  curious  |  intelligent  |  interactive  |  loyal  |  playful  |  social ",
+         "recognitions":"N/A",
+         "shedding":"",
+         "size":"medium",
+         "types":"natural",
+         "weight":"(7.5 to 16) lb  (pounds)",
+         "wikiLink":"http://en.wikipedia.org/wiki/Abyssinian_(cat)"
+      },
+      {  
+         "description":"Large cat with an undomesticated appearance and a naturally short tailTail is generally does not reach its hock, but is at least an inch longCoat may be short and plush or medium longWell muscled with solid bone structureGait, gaze, and size lend to its wild look ",
+         "grooming":"minimal",
+         "hairLength":"long  |  medium  |  short",
+         "id":2,
+         "images":[  
+            "http://www.a-kitty-cats-life.com/american-bobtail.html "
+         ],
+         "name":"American Bobtail",
+         "origin":"United States",
+         "personality":"active  |  affectionate  |  intelligent ",
+         "recognitions":"N/A",
+         "shedding":"",
+         "size":"large",
+         "types":"crossbreed",
+         "weight":"(7 to 15) lb  (pounds)",
+         "wikiLink":"http://en.wikipedia.org/wiki/American_Bobtail"
+      },
+      {  
+         "description":"Medium sized cat with ears that curl out and back into a rosebud positionBorn with straight ears which start to curl back when they are a few days old and finish at about 16 weeksEyes are large and round in shapeCoat may be long or short, and is silky in texture with minimal shedding ",
+         "grooming":"minimal",
+         "hairLength":"long  |  short",
+         "id":3,
+         "images":[  
+            "http://www.catsinfo.com/amcurl.html "
+         ],
+         "name":"American Curl",
+         "origin":"United States",
+         "personality":"affectionate  |  curious  |  energetic  |  inquisitive  |  intelligent  |  social ",
+         "recognitions":"N/A",
+         "shedding":"minimal",
+         "size":"medium",
+         "types":"mutation",
+         "weight":"(6.8 to 11) lb  (pounds)",
+         "wikiLink":"http://en.wikipedia.org/wiki/American_Curl"
+      },
+      {  
+         "description":"Considered medium in size, proportions, musculature, and boningCoat is short, hard, smooth, dense, and requires almost no groomingAdapts to a wide range of living situationsMatures fully at around three or four years of age ",
+         "grooming":"moderate",
+         "hairLength":"short",
+         "id":4,
+         "images":[  
+            "http://www.assetsoflife.com/The-Cat-Place/American_Shorthair_Cat.htm "
+         ],
+         "name":"American Shorthair",
+         "origin":"United States",
+         "personality":"active  |  curious  |  gentle  |  intelligent  |  playful  |  tolerant ",
+         "recognitions":"N/A",
+         "shedding":"minimal",
+         "size":"medium  |  large",
+         "types":"mutation",
+         "weight":"(8 to 15) lb  (pounds)",
+         "wikiLink":"http://en.wikipedia.org/wiki/American_Shorthair"
+      },
+      {  
+         "description":"Medium sized and proportioned cat which has a wiry coatCoat is springy and may be spiked or curly, with the hairs being hooked, crimped, or bentMay require bathing, as it may have sensitive or oily skinReaches full maturity at around age three or four ",
+         "grooming":"minimal",
+         "hairLength":"short",
+         "id":5,
+         "images":[  
+            "http://www.catfacts.org/american-wirehair-cat-facts.htm "
+         ],
+         "name":"American Wirehair",
+         "origin":"United States",
+         "personality":"active  |  affectionate  |  calm  |  gentle  |  inquisitive  |  intelligent  |  loyal  |  playful  |  tolerant ",
+         "recognitions":"N/A",
+         "shedding":"minimal",
+         "size":"medium  |  large",
+         "types":"natural",
+         "weight":"(7.9 to 15) lb  (pounds)",
+         "wikiLink":"http://en.wikipedia.org/wiki/American_Wirehair"
+      }
+   ]
+}
 ```
 
 ### Breed
@@ -85,7 +178,26 @@ Response when valid returns successfully
 `(application/json)`
 
 ```javascript
-
+{  
+   "breed":{  
+      "description":"Medium sized and muscular cat with a ticked coat and the general appearance of a mountain lionCoat appears iridescent due to its agouti ticking, with bands of color on each hairAlso exists in a Somali variety, which has a  longer coat and furnishings on its ears and tailLarge eyes are surrounded by dark \"eyeliner\" and then another ring of lighter color ",
+      "grooming":"",
+      "hairLength":"medium  |  short",
+      "id":1,
+      "images":[  
+         "http://en.wikipedia.org/wiki/File:Gustav_chocolate.jpg "
+      ],
+      "name":"Abyssinian",
+      "origin":"Egypt",
+      "personality":"active  |  affectionate  |  agenda-driven  |  busy  |  curious  |  intelligent  |  interactive  |  loyal  |  playful  |  social ",
+      "recognitions":"N/A",
+      "shedding":"",
+      "size":"medium",
+      "types":"natural",
+      "weight":"(7.5 to 16) lb  (pounds)",
+      "wikiLink":"http://en.wikipedia.org/wiki/Abyssinian_(cat)"
+   }
+}
 ```
 
 ### List All Adoptables By Breed
