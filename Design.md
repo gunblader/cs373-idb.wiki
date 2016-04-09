@@ -729,25 +729,25 @@ Response when valid returns successfully
 `(application/json)`
 
 ```javascript
-{
-          "organization": {
-            "address1": "N/A", 
-            "address2": "N/A", 
-            "city": "San Antonio", 
-            "country": "N/A", 
-            "description": "N/A", 
-            "email": "HydeParkRescue@gmail.com", 
-            "fax": "2103202956", 
-            "id": 1, 
-            "latitude": 0.0, 
-            "longitude": 0.0, 
-            "name": "HydeParkRescue@gmail.com", 
-            "phone": "210-218-9289  ", 
-            "postalCode": "78751", 
-            "state": "TX", 
-            "url": "0"
-          }
-        }
+{  
+   "organization":{  
+      "address1":"N/A",
+      "address2":"N/A",
+      "city":"San Antonio",
+      "country":"N/A",
+      "description":"N/A",
+      "email":"HydeParkRescue@gmail.com",
+      "fax":"2103202956",
+      "id":1,
+      "latitude":0.0,
+      "longitude":0.0,
+      "name":"HydeParkRescue@gmail.com",
+      "phone":"210-218-9289  ",
+      "postalCode":"78751",
+      "state":"TX",
+      "url":"0"
+   }
+}
 ```
 
 
