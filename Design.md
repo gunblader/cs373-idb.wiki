@@ -751,7 +751,7 @@ Response when valid returns successfully
 ```
 
 
-### Organization
+### Tests
 
 GET API call to run and return the results of the unit tests.
 
