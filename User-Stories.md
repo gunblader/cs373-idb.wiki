@@ -10,25 +10,25 @@ For the team collaboration and estimation of user stories for the third iteratio
 
 Critique our own website.
 
-2. Deploy and launch app on VM
+2. **Deploy and launch app on VM**
 Estimation: 40
 
-3. Create Rackspace VM
+3. **Create Rackspace VM**
 Estimation: 40
 
-4. Improve technical report
+4. **Improve technical report**
 Estimation: 20
 
-5. Create a presentation
+5. **Create a presentation**
 Estimation: 13
 
-6. Critique other team's website
+6. **Critique other team's website**
 Estimation: 5
 
-7. Exercise other team's API
+7. **Exercise other team's API**
 
-8. Implement backend logic for search
+8. **Implement backend logic for search**
 
-9. Update db with indexes for searching
+9. **Update db with indexes for searching**
 
-10. Create a search capability frontend
+10. **Create a search capability frontend**
