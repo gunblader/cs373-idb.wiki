@@ -10,9 +10,18 @@ For the team collaboration and estimation of user stories for the third iteratio
     * **Estimation:** 5
     * **Time:** N/A hours
     * **Completed by:** Sonny
-* **Deploy and launch app on VM** | **Estimation:** 40 | **Time:** 10 hours | **Completed by:** Kelvin
-* **Create Rackspace VM** | **Estimation:** 20 | **Time:** 3 hours | **Completed by:** Kevin
-* **Improve technical report** | **Estimation:** 20 | **Time:** 3 hours | **Completed by:** Team
+* **Deploy and launch app on VM**
+    * **Estimation:** 40
+    * **Time:** 10 hours
+    * **Completed by:** Kelvin
+* **Create Rackspace VM**
+    * **Estimation:** 20
+    * **Time:** 3 hours
+    * **Completed by:** Kevin
+* **Improve technical report**
+    * **Estimation:** 20
+    * **Time:** 3 hours
+    * **Completed by:** Team
 * **Create a presentation** | **Estimation:** 13 | **Time:** N/A hours | **Completed by:** Team
 * **Critique other team's website** | **Estimation:** 5 | **Time:** N/A hours | **Completed by:** Sonny
 * **Exercise other team's API** | **Estimation:** 20 | **Time:** 6 hours | **Completed by:** Sonny
