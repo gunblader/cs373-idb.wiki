@@ -22,9 +22,27 @@ For the team collaboration and estimation of user stories for the third iteratio
     * **Estimation:** 20
     * **Time:** 3 hours
     * **Completed by:** Team
-* **Create a presentation** | **Estimation:** 13 | **Time:** N/A hours | **Completed by:** Team
-* **Critique other team's website** | **Estimation:** 5 | **Time:** N/A hours | **Completed by:** Sonny
-* **Exercise other team's API** | **Estimation:** 20 | **Time:** 6 hours | **Completed by:** Sonny
-* **Implement backend logic for search** | **Estimation:** 40 | **Time:** N/A hours | **Completed by:** Paul
-* **Update db with indexes for searching** | **Estimation:** 20 | **Time:** N/A hours | **Completed by:** Paul
-* **Create a search capability frontend** | **Estimation:** 40 | **Time:** 15 hours | **Completed by:** Jeannette
+* **Create a presentation**
+    * **Estimation:** 13
+    * **Time:** N/A hours
+    * **Completed by:** Team
+* **Critique other team's website**
+    * **Estimation:** 5
+    * **Time:** N/A hours
+    * **Completed by:** Sonny
+* **Exercise other team's API**
+    * **Estimation:** 20
+    * **Time:** 6 hours
+    * **Completed by:** Sonny
+* **Implement backend logic for search**
+    * **Estimation:** 40
+    * **Time:** N/A hours
+    * **Completed by:** Paul
+* **Update db with indexes for searching*
+    * **Estimation:** 20
+    * **Time:** N/A hours
+    * **Completed by:** Paul
+* **Create a search capability frontend**
+    * **Estimation:** 40
+    * **Time:** 15 hours
+    * **Completed by:** Jeannette
