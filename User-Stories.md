@@ -14,14 +14,14 @@ For the team collaboration and estimation of user stories for the third iteratio
 
 4. **Improve technical report** | **Estimation:** 20 | **Time:** 3 hours | **Completed by:** Team
 
-5. **Create a presentation** | **Estimation:** 13 | **Completed by:** Team
+5. **Create a presentation** | **Estimation:** 13 | **Time:** N/A hours | **Completed by:** Team
 
-6. **Critique other team's website** | **Estimation:** 5 | **Completed by:** Sonny
+6. **Critique other team's website** | **Estimation:** 5 | **Time:** N/A hours | **Completed by:** Sonny
 
 7. **Exercise other team's API** | **Estimation:** 20 | **Time:** 6 hours | **Completed by:** Sonny
 
-8. **Implement backend logic for search** | **Estimation:** 40 | **Completed by:** Paul
+8. **Implement backend logic for search** | **Estimation:** 40 | **Time:** N/A hours | **Completed by:** Paul
 
-9. **Update db with indexes for searching** | **Estimation:** 20 | **Completed by:** Paul
+9. **Update db with indexes for searching** | **Estimation:** 20 | **Time:** N/A hours | **Completed by:** Paul
 
 10. **Create a search capability frontend** | **Estimation:** 40 | **Time:** 15 hours | **Completed by:** Jeannette
