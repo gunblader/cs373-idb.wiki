@@ -2,7 +2,7 @@
 
 **[Introduction](https://github.com/gunblader/cs373-idb/wiki/Introduction)**
 
-**[Design](https://github.com/gunblader/cs373-idb/wiki/Design)**
+**[Desig - API](https://github.com/gunblader/cs373-idb/wiki/Design)**
 
 **[Models](https://github.com/gunblader/cs373-idb/wiki/Models)**
 
