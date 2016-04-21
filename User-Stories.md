@@ -6,10 +6,9 @@ For the team collaboration and estimation of user stories for the third iteratio
 
 #Our User Stories
 
-1. Critique our Website
+1. **Critique our Website** | **Estimation:** 5
 
-
-**Estimation:** 5
+Critique our own website.
 
 2. Deploy and launch app on VM
 Estimation: 40
