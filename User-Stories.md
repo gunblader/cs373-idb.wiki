@@ -6,7 +6,8 @@ For the team collaboration and estimation of user stories for the third iteratio
 
 #Our User Stories
 
-* **Critique our Website** | **Estimation:** 5 | **Time:** N/A hours | **Completed by:** Sonny
+* **Critique our Website**
+    * **Estimation:** 5 | **Time:** N/A hours | **Completed by:** Sonny
 * **Deploy and launch app on VM** | **Estimation:** 40 | **Time:** 10 hours | **Completed by:** Kelvin
 * **Create Rackspace VM** | **Estimation:** 20 | **Time:** 3 hours | **Completed by:** Kevin
 * **Improve technical report** | **Estimation:** 20 | **Time:** 3 hours | **Completed by:** Team
