@@ -8,20 +8,20 @@ For the team collaboration and estimation of user stories for the third iteratio
 
 1. **Critique our Website** | **Estimation:** 5
 
-2. **Deploy and launch app on VM** | **Estimation:** 5
+2. **Deploy and launch app on VM** | **Estimation:** 40
 
-3. **Create Rackspace VM** | **Estimation:** 5
+3. **Create Rackspace VM** | **Estimation:** 40
 
-4. **Improve technical report** | **Estimation:** 5
+4. **Improve technical report** | **Estimation:** 20
 
-5. **Create a presentation** | **Estimation:** 5
+5. **Create a presentation** | **Estimation:** 13
 
 6. **Critique other team's website** | **Estimation:** 5
 
-7. **Exercise other team's API** | **Estimation:** 5
+7. **Exercise other team's API** | **Estimation:** 20
 
-8. **Implement backend logic for search** | **Estimation:** 5
+8. **Implement backend logic for search** | **Estimation:** 40
 
-9. **Update db with indexes for searching** | **Estimation:** 5
+9. **Update db with indexes for searching** | **Estimation:** 20
 
-10. **Create a search capability frontend** | **Estimation:** 5
+10. **Create a search capability frontend** | **Estimation:** 20
