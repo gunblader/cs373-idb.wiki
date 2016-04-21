@@ -38,7 +38,7 @@ For the team collaboration and estimation of user stories for the third iteratio
     * **Estimation:** 40
     * **Time:** N/A hours
     * **Completed by:** Paul
-* **Update db with indexes for searching*
+* **Update db with indexes for searching**
     * **Estimation:** 20
     * **Time:** N/A hours
     * **Completed by:** Paul
