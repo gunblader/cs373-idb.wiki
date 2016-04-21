@@ -6,22 +6,22 @@ For the team collaboration and estimation of user stories for the third iteratio
 
 #Our User Stories
 
-1. **Critique our Website** | **Estimation:** 5
+1. **Critique our Website** | **Estimation:** 5 | **Time:** N/A hours | **Completed by:** Sonny
 
-2. **Deploy and launch app on VM** | **Estimation:** 40 | **Time:** 10 hours
+2. **Deploy and launch app on VM** | **Estimation:** 40 | **Time:** 10 hours | **Completed by:** Kelvin
 
-3. **Create Rackspace VM** | **Estimation:** 20 | **Time:** 3 hours
+3. **Create Rackspace VM** | **Estimation:** 20 | **Time:** 3 hours | **Completed by:** Kevin
 
-4. **Improve technical report** | **Estimation:** 20 | **Time:** 3 hours
+4. **Improve technical report** | **Estimation:** 20 | **Time:** 3 hours | **Completed by:** Team
 
-5. **Create a presentation** | **Estimation:** 13
+5. **Create a presentation** | **Estimation:** 13 | **Completed by:** Team
 
-6. **Critique other team's website** | **Estimation:** 5
+6. **Critique other team's website** | **Estimation:** 5 | **Completed by:** Sonny
 
-7. **Exercise other team's API** | **Estimation:** 20 | **Time:** 6 hours
+7. **Exercise other team's API** | **Estimation:** 20 | **Time:** 6 hours | **Completed by:** Sonny
 
-8. **Implement backend logic for search** | **Estimation:** 40
+8. **Implement backend logic for search** | **Estimation:** 40 | **Completed by:** Paul
 
-9. **Update db with indexes for searching** | **Estimation:** 20
+9. **Update db with indexes for searching** | **Estimation:** 20 | **Completed by:** Paul
 
-10. **Create a search capability frontend** | **Estimation:** 20 | **Time:** 15 hours
+10. **Create a search capability frontend** | **Estimation:** 40 | **Time:** 15 hours | **Completed by:** Jeannette
