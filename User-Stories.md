@@ -24,4 +24,4 @@ For the team collaboration and estimation of user stories for the third iteratio
 
 9. **Update db with indexes for searching** | **Estimation:** 20
 
-10. **Create a search capability frontend** | **Estimation:** 20
+10. **Create a search capability frontend** | **Estimation:** 20 | **Time:** 15 hours
