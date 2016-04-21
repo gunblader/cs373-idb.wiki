@@ -12,4 +12,4 @@
 
 **[Hosting](https://github.com/gunblader/cs373-idb/wiki/Hosting)**
 
-**[User Stories](https://github.com/gunblader/cs373-idb/wiki/UserStories)**
+**[User Stories](https://github.com/gunblader/cs373-idb/wiki/User-Stories)**
