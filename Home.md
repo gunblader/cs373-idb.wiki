@@ -1,6 +1,6 @@
 ##Group: CATastrophe
 
-## URL: [catsgalore.me](catsgalore.me)
+## URL: [catsgalore.me](http://www.catsgalore.me/)
 
 ##Members
 * Jeannette Tang
