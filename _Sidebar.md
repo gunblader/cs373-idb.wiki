@@ -4,6 +4,8 @@
 
 **[Design - API](https://github.com/gunblader/cs373-idb/wiki/Design)**
 
+**[Search](https://github.com/gunblader/cs373-idb/wiki/Search)**
+
 **[Models](https://github.com/gunblader/cs373-idb/wiki/Models)**
 
 **[MySQL-Database](https://github.com/gunblader/cs373-idb/wiki/MySQL-Database)**
