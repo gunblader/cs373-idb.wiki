@@ -6,43 +6,43 @@ For the team collaboration and estimation of user stories for the third iteratio
 
 #Our User Stories
 
-* **Critique our Website**
+1. **Critique our Website**
     * **Estimation:** 5
     * **Time:** N/A hours
     * **Completed by:** Sonny
-* **Deploy and launch app on VM**
+2. **Deploy and launch app on VM**
     * **Estimation:** 40
     * **Time:** 10 hours
     * **Completed by:** Kelvin
-* **Create Rackspace VM**
+3. **Create Rackspace VM**
     * **Estimation:** 20
     * **Time:** 3 hours
     * **Completed by:** Kevin
-* **Improve technical report**
+4. **Improve technical report**
     * **Estimation:** 20
     * **Time:** 3 hours
     * **Completed by:** Team
-* **Create a presentation**
+5. **Create a presentation**
     * **Estimation:** 13
     * **Time:** N/A hours
     * **Completed by:** Team
-* **Critique other team's website**
+6. **Critique other team's website**
     * **Estimation:** 5
     * **Time:** N/A hours
     * **Completed by:** Sonny
-* **Exercise other team's API**
+7. **Exercise other team's API**
     * **Estimation:** 20
     * **Time:** 6 hours
     * **Completed by:** Sonny
-* **Implement backend logic for search**
+8. **Implement backend logic for search**
     * **Estimation:** 40
     * **Time:** N/A hours
     * **Completed by:** Paul
-* **Update db with indexes for searching**
+9. **Update db with indexes for searching**
     * **Estimation:** 20
     * **Time:** N/A hours
     * **Completed by:** Paul
-* **Create a search capability frontend**
+10. **Create a search capability frontend**
     * **Estimation:** 40
     * **Time:** 15 hours
     * **Completed by:** Jeannette
