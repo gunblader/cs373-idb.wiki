@@ -11,11 +11,11 @@ First in models.py we added the code below so that they are searchable and vecto
 Python```
 make_searchable()
 
-\@vectorizer(db.Integer)
+@vectorizer(db.Integer)
 def integer_vectorizer(column):
     return db.cast(column, db.String)
 
-\@vectorizer(db.Float)
+@vectorizer(db.Float)
 def integer_vectorizer(column):
     return db.cast(column, db.String)
 ```
