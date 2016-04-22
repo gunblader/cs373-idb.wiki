@@ -1,4 +1,4 @@
-# MySQL Datbase
+# PostgreSQL Database
 We used these two APIs to gather information that we put into our database.
  - Pet Finder API
  - Wolfram Alpha API
