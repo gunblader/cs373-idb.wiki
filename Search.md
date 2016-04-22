@@ -9,7 +9,7 @@ To accomplish this we first updated the models with.
 First in models.py we added the code below so that they are searchable and vectorized.
 
 
-Python```
+```
 make_searchable()
 
 vectorizer(db.Integer)
