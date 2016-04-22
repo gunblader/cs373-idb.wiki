@@ -5,6 +5,23 @@
 For the search functionality in CatsGalore.me, we used SQLAlchemy Searchable, which made for easy integration into the current models. Information can be found [here](https://sqlalchemy-searchable.readthedocs.org/en/latest/) on SQLAlchemy Searchable.
 
 To accomplish this we first updated the models with.
+
+First in models.py we added the code below so that they are searchable and vectorized.
+
+Python```
+make_searchable()
+
+@vectorizer(db.Integer)
+def integer_vectorizer(column):
+    return db.cast(column, db.String)
+
+@vectorizer(db.Float)
+def integer_vectorizer(column):
+    return db.cast(column, db.String)
+```
+
+
+
 Python```
 class MyModel(db.Model):
     query_class   = MyModelQuery
