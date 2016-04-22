@@ -17,7 +17,7 @@ For the team collaboration and estimation of user stories for the third iteratio
 3. **Create Rackspace VM**
     * **Estimation:** 20
     * **Time:** 3 hours
-    * **Completed by:** Kevin
+    * **Completed by:** Kelvin
 4. **Improve technical report**
     * **Estimation:** 20
     * **Time:** 3 hours
