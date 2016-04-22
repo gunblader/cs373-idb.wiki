@@ -38,7 +38,7 @@ class MyModel(db.Model):
 
 ```
 
-Then we added the function in order to make searching our database
+Then we added the function in order to make searching our database. This returns a dict with the "and" and "or" results, each a key in the dict, which contains another dicts with adoptables, organizations and breeds as keys. In these a list of each is contained.
 
 ```
 def searchCats(search_term):
