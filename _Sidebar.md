@@ -8,7 +8,7 @@
 
 **[Models](https://github.com/gunblader/cs373-idb/wiki/Models)**
 
-**[MySQL-Database](https://github.com/gunblader/cs373-idb/wiki/MySQL-Database)**
+**[PostgreSQL-Database](https://github.com/gunblader/cs373-idb/wiki/PostgreSQL-Database)**
 
 **[Tools](https://github.com/gunblader/cs373-idb/wiki/Tools)**
 
