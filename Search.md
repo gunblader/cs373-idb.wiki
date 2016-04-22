@@ -37,3 +37,9 @@ class MyModel(db.Model):
         self.search_vector = search_vector
 
 ```
+
+Then we added the function in order to make searching our databass
+
+```
+def searchCats(search_term):
+```
