@@ -21,6 +21,8 @@ def integer_vectorizer(column):
     return db.cast(column, db.String)
 ```
 
+Then we update each of the models with
+
 ```
 class MyModel(db.Model):
     query_class   = MyModelQuery
