@@ -38,8 +38,18 @@ class MyModel(db.Model):
 
 ```
 
-Then we added the function in order to make searching our databass
+Then we added the function in order to make searching our database
 
 ```
 def searchCats(search_term):
 ```
+
+Which ultimately make a call similar to
+
+```
+results = search(MyModel.query, "search query")
+```
+
+This will return MyModel instances in he database which matched the criteria of the search query.
+
+In order to implement "or" searching we inserted " or " in place of every space in the search query, and for "and" searching we passed the query as given.
