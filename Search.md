@@ -57,8 +57,8 @@ In order to implement "or" searching we inserted " or " in place of every space 
 ##Frontend
 
 Because we used a template, adding a search bar to the navigation bar did not work out too pretty. Not only did the search bar not fit well, but it messed up our navigations. Instead, we added the search bar into our menu slide out. Although we realize that this may be bad UX, we sacrificed our UX for a better UI. To add a simple search bar, we added a code like this: <br/>
-```<form name="theform" METHOD="get" ACTION="/search"> <br/>
-<input name="q" type="search" class="form-control" id="search" placeholder="Search..." />```<br/>
+```<form name="theform" METHOD="get" ACTION="/search">```<br/>
+```<input name="q" type="search" class="form-control" id="search" placeholder="Search..." />```<br/>
 In our app.py, we had to take into account of the search query the user inputs and call a function in order to pull data back.
 ```@app.route('/search')
 def search_results(query=None):
